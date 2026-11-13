@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying manuscript."
+title: "Analysis code for: Single-cell-informed keratinocyte state remodeling and a 30-gene KC-proliferating program score in psoriasis"
+authors:
+  - family-names: Shi
+    given-names: Dongmei
+    orcid: "https://orcid.org/0000-0002-0886-4191"
+version: 1.0.0
+date-released: 2026-11-13
+license: MIT

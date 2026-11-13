@@ -1,0 +1,25 @@
+# R session artefacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Raw and derived data (download from GEO; never commit)
+sources/raw/
+data/
+cache/
+artifacts/
+
+# Secrets (never commit)
+.env
+*.token
+.zenodo_token
+
+# Logs
+*.log
+logs/
+scripts/debug_meta.R
+
+# OS files
+.DS_Store
+Thumbs.db

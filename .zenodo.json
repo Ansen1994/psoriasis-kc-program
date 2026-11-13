@@ -1,0 +1,22 @@
+{
+  "title": "Analysis code for: Single-cell-informed keratinocyte state remodeling and a 30-gene KC-proliferating program score in psoriasis",
+  "description": "R scripts reproducing the single-cell annotation, signature locking, held-out evaluation, independent single-cell and spatial validation, treatment-response analysis and head-to-head AUC comparison for the accompanying manuscript.",
+  "creators": [
+    {
+      "name": "Shi, Dongmei",
+      "orcid": "0000-0002-0886-4191",
+      "affiliation": "Department of Dermatology, Jining No.1 People's Hospital, Jining, Shandong, PR China"
+    }
+  ],
+  "keywords": [
+    "psoriasis",
+    "keratinocyte",
+    "single-cell RNA sequencing",
+    "transcriptomic signature",
+    "bioinformatics"
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "language": "eng"
+}
