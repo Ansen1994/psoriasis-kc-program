@@ -58,8 +58,15 @@ sel <- merge(cand[,c('gene','direction','median_log2FC')], merge_disc, by='gene'
 sel <- sel[!grepl('^RP[LS]', sel$gene) & !grepl('^MT-', sel$gene) &
            !grepl('TOTALSEQ', sel$gene) & !grepl('^AHH', sel$gene) &
            abs(sel$median_log2FC) <= 6, ]
-sel$primary_eligible <- sel$both_sig_same
-sel$relaxed_eligible <- sel$one_sig_same & abs(sel$median_log2FC) >= 1
+# The two bulk cohorts must agree with each other AND with the single-cell
+# direction. The original rule omitted the second check, which allowed F3
+# (single-cell up, bulk down) into the panel.
+sel$concordant_single_cell <-
+  sign(sel$median_log2FC) == sign(sel$logFC_GSE13355) &
+  sign(sel$median_log2FC) == sign(sel$logFC_GSE30999)
+sel$primary_eligible <- sel$both_sig_same & sel$concordant_single_cell
+sel$relaxed_eligible <- sel$one_sig_same & sel$concordant_single_cell &
+  abs(sel$median_log2FC) >= 1
 
 cat('Candidate universe after technical/saturation filters:', nrow(sel), '\n')
 cat('Both-cohort significant same direction:', sum(sel$primary_eligible), '\n')
@@ -73,9 +80,9 @@ select_side <- function(direction_name) {
   a <- x[x$primary_eligible, ]
   b <- x[x$relaxed_eligible, ]
   if (nrow(a) >= 10) {
-    chosen <- head(a, 15); rule <- 'both_GSE13355_GSE30999_significant_same_direction'
+    chosen <- head(a, 15); rule <- 'both_cohorts_significant_and_single_cell_concordant'
   } else {
-    chosen <- head(b, 15); rule <- 'relaxed_one_cohort_significant_same_direction_absFC_ge1'
+    chosen <- head(b, 15); rule <- 'relaxed_one_cohort_significant_and_single_cell_concordant_absFC_ge1'
   }
   chosen$selection_rule <- rule
   chosen
@@ -96,7 +103,7 @@ stopifnot(nrow(sig_out) >= 10, nrow(sig_out) <= 30,
 write.csv(sig_out, file.path(out,'KC_proliferating_signature.csv'), row.names = FALSE)
 sel_log <- sig[,c('gene','direction','median_log2FC','logFC_GSE13355','adj.P.Val_GSE13355',
                   'logFC_GSE30999','adj.P.Val_GSE30999','same_direction','sig_GSE13355',
-                  'sig_GSE30999','selection_rule','weight','cohorts')]
+                  'sig_GSE30999','concordant_single_cell','selection_rule','weight','cohorts')]
 write.csv(sel_log, file.path(out,'KC_signature_selection_log.csv'), row.names = FALSE)
 print(sig_out)
 

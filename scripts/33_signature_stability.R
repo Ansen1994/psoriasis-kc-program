@@ -122,10 +122,12 @@ select_one <- function(idx133, idx309) {
     !grepl('TOTALSEQ', m$gene) & !grepl('^AHH', m$gene) &
     abs(m$median_log2FC) <= 6, ]
   m$same <- sign(m$logFC_133) == sign(m$logFC_309)
+  m$concordant <- sign(m$median_log2FC) == sign(m$logFC_133)
   m$sig133 <- m$adj.P.Val_133 < 0.05 & abs(m$logFC_133) >= 0.5
   m$sig309 <- m$adj.P.Val_309 < 0.05 & abs(m$logFC_309) >= 0.5
-  m$primary <- m$same & m$sig133 & m$sig309
-  m$relaxed <- m$same & (m$sig133 | m$sig309) & abs(m$median_log2FC) >= 1
+  m$primary <- m$same & m$concordant & m$sig133 & m$sig309
+  m$relaxed <- m$same & m$concordant & (m$sig133 | m$sig309) &
+    abs(m$median_log2FC) >= 1
   choose_side <- function(dir) {
     x <- m[m$direction == dir, ]
     x <- x[order(-abs(x$median_log2FC)), ]

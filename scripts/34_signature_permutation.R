@@ -6,6 +6,7 @@ suppressPackageStartupMessages({
   library(Biobase)
   library(pROC)
   library(ggplot2)
+  library(patchwork)
 })
 source('analysis/00_plot_style.R')
 set.seed(20261113)

@@ -11,7 +11,7 @@ suppressPackageStartupMessages({
 })
 source('analysis/00_plot_style.R')
 
-cache <- Sys.getenv('GSE202011_DIR', unset = file.path('sources', 'raw', 'GSE202011'))
+cache <- 'F:/Codex/wbdata/GSE202011'
 out <- 'data/validation'
 fig <- 'artifacts/validation'
 dir.create(out, recursive = TRUE, showWarnings = FALSE)

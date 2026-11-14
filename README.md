@@ -1,6 +1,12 @@
 # Single-cell-informed keratinocyte state remodeling and a 30-gene KC-proliferating program score in psoriasis
 
-Analysis code accompanying the manuscript submitted to *Clinical, Cosmetic and Investigational Dermatology*.
+Analysis code accompanying the manuscript submitted to *Scientific Reports*.
+
+Version 1.1.0 (2026-11-14): the locked panel uses **CHI3L2** instead of F3.
+The selection rule now requires the bulk direction to be concordant with the
+single-cell direction; F3 was excluded because it was up in the single-cell
+state but down in all three bulk cohorts. The full pipeline was rerun, and the
+two-cohort-locked 30-gene score has 15 up and 15 down genes.
 
 ## Data sources (public)
 
@@ -22,18 +28,22 @@ Download the processed matrices from NCBI GEO into `sources/raw/<GSE>/`.
 |---|---|
 | 01-16 | feasibility, cohort metadata, bulk differential expression |
 | 17-22 | GSE228421 single-cell processing, annotation, KC states, DC subset |
-| 23 | 30-gene signature locked on GSE13355 + GSE30999 only |
+| 23 | 30-gene signature locked on GSE13355 + GSE30999, with single-cell direction concordance |
 | 24-26 | state localization, robustness, Figure 3 |
 | 27-31 | Figures 1-2, severity boundary, GSE173706 validation |
 | 32-36 | spatial validation, permutation, gene-level concordance |
 | 37 | GSE173706 de novo KC-state reannotation (Figure S10) |
-| 38 | GSE212476 treatment response (Figure S11) |
-| 39-40 | head-to-head AUC comparison (Figure S12) |
+| 38 | GSE212476 treatment response (Figure 4) |
+| 40 | head-to-head AUC comparison (Figure S11) |
+| 41 | GSVA Hallmark correlation (Figure S12) |
+| 42 | relaxed-rule sensitivity and BH correction |
+| 43-44 | deconvolution (NNLS; Figure S13) |
 
 ## Signature
 
 `signature_definition.csv` contains the locked 30 genes (15 up, 15 down),
 their direction, weight, single-cell median log2FC, and supporting cohorts.
+The up-regulated genes include CHI3L2; F3 is not in the locked panel.
 
 ## License
 
