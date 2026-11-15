@@ -2,11 +2,15 @@
 
 Analysis code accompanying the manuscript submitted to *Scientific Reports*.
 
-Version 1.1.0 (2026-11-14): the locked panel uses **CHI3L2** instead of F3.
+Version 1.1.1 (2026-11-15): the locked panel uses **CHI3L2** instead of F3.
 The selection rule now requires the bulk direction to be concordant with the
 single-cell direction; F3 was excluded because it was up in the single-cell
 state but down in all three bulk cohorts. The full pipeline was rerun, and the
 two-cohort-locked 30-gene score has 15 up and 15 down genes.
+
+Version 1.1.1 adds the missing-gene sensitivity analysis (script 49), the exact
+R/package environment record (script 50 and `sessionInfo_analysis_environment.txt`),
+and revised Figure 3 legends. The scientific 30-gene panel is unchanged from 1.1.0.
 
 ## Data sources (public)
 
@@ -20,7 +24,10 @@ Download the processed matrices from NCBI GEO into `sources/raw/<GSE>/`.
 ## Environment
 
 - R 4.4.2
-- Seurat 5.3.0, harmony, edgeR, limma, pROC, GEOquery, data.table, ggplot2, patchwork, png
+- Seurat 5.3.0/SeuratObject 5.1.0, Harmony 1.2.3, edgeR 4.4.2, limma 3.62.2
+- pROC 1.19.1, GEOquery 2.74.0, GSVA 2.0.7, rhdf5 2.50.2, nnls 1.6
+- ggplot2 4.0.3, patchwork 1.3.0, data.table 1.16.4
+- The complete environment record is in `sessionInfo_analysis_environment.txt`.
 
 ## Script order
 
@@ -38,6 +45,8 @@ Download the processed matrices from NCBI GEO into `sources/raw/<GSE>/`.
 | 41 | GSVA Hallmark correlation (Figure S12) |
 | 42 | relaxed-rule sensitivity and BH correction |
 | 43-44 | deconvolution (NNLS; Figure S13) |
+| 49 | 30-gene versus GSE212476-compatible 26-gene sensitivity analysis |
+| 50 | capture the exact R and package environment |
 
 ## Signature
 
