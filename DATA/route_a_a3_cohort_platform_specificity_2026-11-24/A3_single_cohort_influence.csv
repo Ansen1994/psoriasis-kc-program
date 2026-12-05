@@ -1,0 +1,7 @@
+cohort,platform,pairs,delta_auc,status,contribution_share_of_valid_pairs,leave_one_out_delta_change,driver_flag
+GSE14905,GPL570,28,0.317602,supported,0.10728,-0.02666287,supported_cell
+GSE41664,GPL570,53,0.206479,supported,0.203065,-0.02821999,supported_cell
+GSE6710,GPL96,13,0,not_evaluable_auc_ceiling,not_applicable,0,not_primary_support
+GSE154200,RNA-seq,88,0.01937,uncertain,0.337165,0.0388415,not_primary_support
+GSE121212,RNA-seq,27,0.053498,uncertain,0.103448,0.00487279,not_primary_support
+GSE201827,GPL570,65,0.030769,uncertain,0.249042,0.02154281,not_primary_support

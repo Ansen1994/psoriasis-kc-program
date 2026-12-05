@@ -1,0 +1,23 @@
+parameter,value,applies_to
+signature_genes,30,all cohorts
+signature_up,15,all cohorts
+signature_down,15,all cohorts
+signature_hash,eb4af778144e53f510a5474c2ff59c104bcd739a38b0a601f3377248b76cfff2,KC_proliferating_signature.csv
+paired_endpoint,lesional sample coded 1 and nonlesional sample coded 0 within the same patient,four-cohort increment
+GSE14905_pairs,28,GSE14905
+GSE41664_pairs,53,GSE41664
+GSE6710_pairs,13,GSE6710
+GSE154200_pairs,88,GSE154200
+combined_pairs,182,four-cohort increment
+combined_samples,364,four-cohort increment
+baseline_Core4,KRT16 plus HALLMARK_INFLAMMATORY_RESPONSE plus HALLMARK_INTERFERON_GAMMA_RESPONSE plus HALLMARK_E2F_TARGETS,increment
+baseline_GO4,GOBP_KERATINOCYTE_DIFFERENTIATION plus the other three Core4 features,increment sensitivity
+model,nonnegative ridge logistic regression with unpenalized intercept,increment
+lambda,1.0,increment
+cross_validation,patient-level leave-one-pair-out,increment
+bootstrap_replicates,2000,patient-level percentile CI
+minimum_meaningful_delta_auc,0.03,prespecified increment threshold
+supported_rule,95% CI lower bound >= 0.03,classification
+not_supported_rule,95% CI upper bound < 0.03,classification
+expected_model_comparisons,8,four cohorts by two baselines
+convergence_failures,0,frozen run

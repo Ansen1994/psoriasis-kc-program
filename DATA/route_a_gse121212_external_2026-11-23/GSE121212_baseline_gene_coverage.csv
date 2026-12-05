@@ -1,0 +1,5 @@
+"feature_type","feature_id","genes_declared","genes_present","coverage_percent","missing_genes"
+"baseline","KC_pathway",179,167,93.2960893854749,"KRT76;KRTAP6-1;KRTAP6-2;KRTAP6-3;LCE7A;LORICRIN;MACROH2A1;MACROH2A2;PLAAT4;REG3A;REG3G;SPRR5"
+"baseline","Inflammatory",200,196,98,"ICAM4;MEP1A;NPFFR2;SELENOS"
+"baseline","IFN_gamma",200,196,98,"MARCHF1;RIGI;TMT1B;WARS1"
+"baseline","Proliferation",200,195,97.5,"CNOT9;H2AX;H2AZ1;JPT1;MRE11"

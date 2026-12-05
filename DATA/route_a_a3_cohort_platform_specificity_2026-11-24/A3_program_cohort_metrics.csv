@@ -1,0 +1,7 @@
+cohort,platform,pairs,samples,baseline_auc,baseline_auc_ci_low,baseline_auc_ci_high,combined_auc,combined_auc_ci_low,combined_auc_ci_high,delta_auc,delta_auc_ci_low,delta_auc_ci_high,status,status_detail,coverage_percent,bootstrap_replicates,source
+GSE14905,GPL570,28,56,0.678571,0.501276,0.832908,0.996173,0.977041,1,0.317602,0.165816,0.488552,supported,Bootstrap 95% lower bound for Delta AUC is at least 0.03.,100,2000,frozen patient-level predictions
+GSE41664,GPL570,53,106,0.789249,0.716607,0.861534,0.995728,0.987184,1,0.206479,0.134559,0.283749,supported,Bootstrap 95% lower bound for Delta AUC is at least 0.03.,100,2000,frozen patient-level predictions
+GSE6710,GPL96,13,26,1,1,1,1,1,1,0,0,0,not_evaluable_auc_ceiling,The shared GO4 baseline is already at the AUC ceiling.,100,2000,frozen patient-level predictions
+GSE154200,RNA-seq,88,176,0.965522,0.939695,0.986699,0.984892,0.966813,0.998709,0.01937,0.007361,0.033707,uncertain,Bootstrap 95% interval crosses the prespecified 0.03 threshold.,100,2000,frozen patient-level predictions
+GSE121212,RNA-seq,27,54,0.903978,0.816187,0.997257,0.957476,0.89297,1,0.053498,0,0.119342,uncertain,,96.67,2000,frozen patient-level predictions
+GSE201827,GPL570,65,130,0.911953,0.843769,0.97042,0.942722,0.873604,0.997633,0.030769,-0.011367,0.07645,uncertain,,100,2000,frozen patient-level predictions

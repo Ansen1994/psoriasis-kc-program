@@ -1,0 +1,230 @@
+{
+  "generated_at_utc": "2026-11-23T17:01:58.932Z",
+  "status": "COVERAGE_GATE_PASSED_OUTCOME_CALCULATION_FOLLOWS",
+  "cohort": "GSE201827",
+  "mode": "full",
+  "matrix_counts": {
+    "samples": 434,
+    "subjects": 99,
+    "timepoints": {
+      "BL": 144,
+      "Control": 17,
+      "W12": 144,
+      "W52": 129
+    },
+    "tissues": {
+      "LS": 208,
+      "NL": 209,
+      "Normal": 17
+    },
+    "treatments": {
+      "Placebo": 149,
+      "Secukinumab": 268,
+      "Untreated": 17
+    },
+    "platforms": {
+      "GPL570": 434
+    },
+    "data_processing": {
+      "GCRMA (using gcrma package from R/Bioconductor).": 434
+    }
+  },
+  "patients": 65,
+  "samples": 130,
+  "complete_pairs": 65,
+  "treatment_pair_counts": {
+    "Placebo": 24,
+    "Secukinumab": 41
+  },
+  "incomplete_baseline_patients_excluded": 14,
+  "feature_coverage": [
+    {
+      "feature_type": "baseline",
+      "feature_id": "KC_pathway",
+      "feature_label": "GOBP_KERATINOCYTE_DIFFERENTIATION",
+      "genes_declared": 179,
+      "genes_present": 148,
+      "genes_scored": 148,
+      "coverage_percent": "82.68",
+      "missing_genes": "HRNR;KRTAP6-1;KRTAP6-2;KRTAP6-3;LCE1A;LCE1C;LCE1D;LCE1F;LCE2A;LCE2C;LCE2D;LCE3A;LCE3B;LCE3C;LCE3E;LCE4A;LCE5A;LCE6A;LCE7A;LIPK;LIPM;LIPN;LORICRIN;MACROH2A1;MACROH2A2;MIR125B1;PLAAT4;SPRR2D;SPRR2E;SPRR2F;SPRR5",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/c5.go.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "Inflammatory",
+      "feature_label": "HALLMARK_INFLAMMATORY_RESPONSE",
+      "genes_declared": 200,
+      "genes_present": 199,
+      "genes_scored": 199,
+      "coverage_percent": "99.50",
+      "missing_genes": "SELENOS",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "IFN_gamma",
+      "feature_label": "HALLMARK_INTERFERON_GAMMA_RESPONSE",
+      "genes_declared": 200,
+      "genes_present": 196,
+      "genes_scored": 196,
+      "coverage_percent": "98.00",
+      "missing_genes": "MARCHF1;RIGI;TMT1B;WARS1",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "Proliferation",
+      "feature_label": "HALLMARK_E2F_TARGETS",
+      "genes_declared": 200,
+      "genes_present": 195,
+      "genes_scored": 195,
+      "coverage_percent": "97.50",
+      "missing_genes": "H2AX;H2AZ1;JPT1;MMS22L;MRE11",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "KC_program",
+      "feature_label": "Current 30-gene KC-proliferating program",
+      "genes_declared": 30,
+      "genes_present": 30,
+      "genes_scored": 30,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/signature/KC_proliferating_signature.csv",
+      "directions": "up;up;up;up;up;up;up;up;up;up;up;up;up;up;up;down;down;down;down;down;down;down;down;down;down;down;down;down;down;down"
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "RRDS",
+      "feature_label": "R-loop-related diagnostic signature",
+      "genes_declared": 8,
+      "genes_present": 8,
+      "genes_scored": 8,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "RiboSisRG",
+      "feature_label": "Ribosome-biogenesis-related six-gene model",
+      "genes_declared": 6,
+      "genes_present": 6,
+      "genes_scored": 6,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "TRGS",
+      "feature_label": "Treg-associated five-gene signature",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "IMscore",
+      "feature_label": "Immune-microenvironment five-gene score",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "Ferroptosis8",
+      "feature_label": "Ferroptosis-related eight-gene model",
+      "genes_declared": 8,
+      "genes_present": 8,
+      "genes_scored": 8,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "Apoptosis5",
+      "feature_label": "Apoptosis-proliferation five-gene model",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "m6A10",
+      "feature_label": "m6A-regulator ten-gene model",
+      "genes_declared": 10,
+      "genes_present": 10,
+      "genes_scored": 10,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "PLOS14",
+      "feature_label": "LASSO fourteen-gene lesion/nonlesional model",
+      "genes_declared": 14,
+      "genes_present": 14,
+      "genes_scored": 14,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    }
+  ],
+  "gates": {
+    "program_coverage": 1,
+    "minimum_baseline_coverage": 0.8268000000000001,
+    "program_gate": "pass",
+    "baseline_gate": "pass"
+  },
+  "input_sha256": {
+    "seriesMatrix": "A724C3BBD2655E01E36D1F18B0F8DD17370EC4BE044D09E5CB117BD65133A971",
+    "sourceReadme": "F6A237687715016599BE1794EC71D3223A6618200EB35BF46DB66F33EE6DD540",
+    "gpl570": "D7CD44352127B1E34F3A720EBEA86093EF255A38F1612A85A2962B71BDE8F394",
+    "program": "EB4AF778144E53F510A5474C2FF59C104BCD739A38B0A601F3377248B76CFFF2",
+    "registry": "638ABF2F0B6457F6D6CA407DAEAF313B96A7F4246283532BECA61926C7998184",
+    "go": "D063B43D3E12CEFDBC2E9FC64DF703C3FA4D8B9FCFE6C1A482BE35267CA2598C",
+    "hallmark": "F22066AF72E215CCB7B89D88E492C07E1EEF17534C2CA7B0F9902CFECBBDD8E9",
+    "implementationFreeze": "650061A9F9D03F0532568F793446E0D75FED41A1329CCF9EF5E45A671ECB4A1D",
+    "implementationCorrection": "4BDFD5F1D37DD22A30CFDEA4BFBAAEE8171FA4F73DEE9F14E308D496BB8E3DC1",
+    "implementationScript": "3CD244C1D49B458B76F150BFBAEBCA5BED4AB7C7CD2346D72D1E6771EC0491AC"
+  },
+  "boundary": "Coverage audit only. No external score, AUC, Delta AUC, or P value was calculated in this mode."
+}

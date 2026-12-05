@@ -1,0 +1,7 @@
+cohort,platform,input_type,samples,patients,reference_cells,common_genes,methods,panels,music_namespace_workaround,common_gene_gate,common_gene_gate_passed
+GSE14905,GPL570,series,56,28,13999,16415,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE
+GSE41664,GPL570,series,106,53,13999,16396,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE
+GSE6710,GPL96,series,26,13,13999,11263,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE
+GSE154200,RNA-seq,counts,176,88,13999,16404,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE
+GSE121212,RNA-seq,counts,54,27,13999,17023,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE
+GSE201827,GPL570,series,130,65,13999,16415,MuSiC;NNLS,strict_state;broad_compartment,lazyLoad installed MuSiC 1.0.0 R database; TOAST namespace import blocked by rlang 1.1.4,8000,TRUE

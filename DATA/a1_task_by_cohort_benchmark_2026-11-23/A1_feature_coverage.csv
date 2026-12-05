@@ -1,0 +1,37 @@
+cohort,signature_id,signature_label,genes_declared,genes_on_platform,genes_used,coverage_percent,missing_genes,source
+GSE14905,KC_program,Current 30-gene KC-proliferating program score,30,30,30,100,,data/signature/KC_proliferating_signature.csv
+GSE41664,KC_program,Current 30-gene KC-proliferating program score,30,30,30,100,,data/signature/KC_proliferating_signature.csv
+GSE6710,KC_program,Current 30-gene KC-proliferating program score,30,30,30,100,,data/signature/KC_proliferating_signature.csv
+GSE154200,KC_program,Current 30-gene KC-proliferating program score,30,30,30,100,,data/signature/KC_proliferating_signature.csv
+GSE14905,RRDS,R-loop-related diagnostic signature,8,8,8,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,RiboSisRG,Ribosome-biogenesis-related six-gene model,6,6,6,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,TRGS,Treg-associated five-gene signature,5,5,5,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,IMscore,Immune-microenvironment five-gene score,5,5,5,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,Ferroptosis8,Ferroptosis-related eight-gene model,8,8,8,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,Apoptosis5,Apoptosis-proliferation five-gene model,5,5,5,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,m6A10,m6A-regulator ten-gene model,10,10,10,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE14905,PLOS14,LASSO fourteen-gene lesion/nonlesional model,14,14,14,100,,raw GPL570 annotation + GSE14905 series matrix; cohort-level z-score across 56 paired D2 samples
+GSE41664,RRDS,R-loop-related diagnostic signature,8,8,8,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,RiboSisRG,Ribosome-biogenesis-related six-gene model,6,6,6,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,TRGS,Treg-associated five-gene signature,5,5,5,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,IMscore,Immune-microenvironment five-gene score,5,5,5,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,Ferroptosis8,Ferroptosis-related eight-gene model,8,8,8,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,Apoptosis5,Apoptosis-proliferation five-gene model,5,5,5,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,m6A10,m6A-regulator ten-gene model,10,10,10,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE41664,PLOS14,LASSO fourteen-gene lesion/nonlesional model,14,14,14,100,,data/benchmark/score_stage/GSE41664/D2_gene_zscore_parameters.csv
+GSE6710,RRDS,R-loop-related diagnostic signature,8,8,8,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,RiboSisRG,Ribosome-biogenesis-related six-gene model,6,5,5,83.33333333333334,DEPDC1B,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,TRGS,Treg-associated five-gene signature,5,5,5,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,IMscore,Immune-microenvironment five-gene score,5,5,5,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,Ferroptosis8,Ferroptosis-related eight-gene model,8,8,8,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,Apoptosis5,Apoptosis-proliferation five-gene model,5,5,5,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,m6A10,m6A-regulator ten-gene model,10,10,10,100,,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE6710,PLOS14,LASSO fourteen-gene lesion/nonlesional model,14,12,12,85.71428571428571,DEFB103A;PLA2G4D,data/benchmark/score_stage/GSE6710/D2_gene_zscore_parameters.csv
+GSE154200,RRDS,R-loop-related diagnostic signature,8,8,8,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,RiboSisRG,Ribosome-biogenesis-related six-gene model,6,6,6,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,TRGS,Treg-associated five-gene signature,5,5,5,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,IMscore,Immune-microenvironment five-gene score,5,4,4,80,CXCL8,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,Ferroptosis8,Ferroptosis-related eight-gene model,8,8,8,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,Apoptosis5,Apoptosis-proliferation five-gene model,5,5,5,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,m6A10,m6A-regulator ten-gene model,10,10,10,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv
+GSE154200,PLOS14,LASSO fourteen-gene lesion/nonlesional model,14,14,14,100,,data/benchmark/score_stage_independent/GSE154200/gene_coverage.csv

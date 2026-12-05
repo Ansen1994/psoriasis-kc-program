@@ -1,0 +1,13 @@
+cohort,panel,music_delta_adjusted,music_ci_low,music_ci_high,music_status,nnls_delta_adjusted,nnls_ci_low,nnls_ci_high,nnls_status,sign_concordant,status_concordant,method_dependent
+GSE14905,strict_state,0.02168367,0,0.05612245,uncertain,0.1377551,0.04846939,0.25,supported,true,false,true
+GSE14905,broad_compartment,0.02933673,0.00255102,0.0752551,uncertain,0.16326531,0.06505102,0.27295918,supported,true,false,true
+GSE41664,strict_state,0.02242791,0.00533998,0.04487362,uncertain,0.15307939,0.09220363,0.21538804,supported,true,false,true
+GSE41664,broad_compartment,0.02278391,0.00533998,0.04379672,uncertain,0.15307939,0.09467782,0.21325205,supported,true,false,true
+GSE6710,strict_state,0,0,0,not_evaluable_auc_ceiling,0.01775148,0,0.0591716,uncertain,false,false,true
+GSE6710,broad_compartment,0,0,0,not_evaluable_auc_ceiling,0.00591716,0,0.0295858,not_supported,false,false,true
+GSE154200,strict_state,0.02040289,0.00787707,0.03731921,uncertain,0.02027376,0.00877776,0.03409091,uncertain,true,true,false
+GSE154200,broad_compartment,0.0200155,0.0072314,0.03590199,uncertain,0.01898244,0.00736054,0.03267045,uncertain,true,true,false
+GSE121212,strict_state,0.01234568,0,0.03429355,uncertain,0.05349794,0,0.12345679,uncertain,true,true,false
+GSE121212,broad_compartment,0.01646091,0.00137174,0.03840878,uncertain,0.05349794,0,0.12071331,uncertain,true,true,false
+GSE201827,strict_state,0.02579882,-0.00000592,0.05798817,uncertain,0.03455621,-0.00189941,0.07976331,uncertain,true,true,false
+GSE201827,broad_compartment,0.02508876,0.00023669,0.0556213,uncertain,0.03455621,-0.00142012,0.07881657,uncertain,true,true,false

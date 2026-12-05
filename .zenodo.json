@@ -1,7 +1,11 @@
 {
-  "title": "Analysis code for: Single-cell-informed keratinocyte state remodeling and a 30-gene KC-proliferating program score in psoriasis",
-  "description": "R scripts reproducing the single-cell annotation, signature locking (30 genes; CHI3L2 replaces F3 after a bulk-direction audit), held-out evaluation, independent single-cell and spatial validation, treatment-response analysis, GSVA, deconvolution and head-to-head AUC comparison for the accompanying manuscript.",
+  "title": "Analysis code for: A single-cell-informed proliferating-keratinocyte program provides a reproducible readout of psoriatic lesional state",
+  "description": "Public reproducibility release for the single-cell-informed keratinocyte program, locked 30-gene score, paired audit framework, exact tests, sensitivity analyses, GSE201827 exploratory audit, frozen parameters, run manifests, and figure-generation code accompanying the BMC Medical Genomics manuscript.",
   "creators": [
+    {
+      "name": "Zhang, Huiyu",
+      "affiliation": "Shandong University of Traditional Chinese Medicine, Jinan, Shandong, PR China"
+    },
     {
       "name": "Shi, Dongmei",
       "orcid": "0000-0002-0886-4191",
@@ -12,12 +16,13 @@
     "psoriasis",
     "keratinocyte",
     "single-cell RNA sequencing",
-    "transcriptomic signature",
-    "bioinformatics"
+    "transcriptomics",
+    "reproducibility"
   ],
   "license": "MIT",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "upload_type": "software",
   "access_right": "open",
-  "language": "eng"
+  "language": "eng",
+  "notes": "The version DOI is assigned by Zenodo to GitHub release tag v1.2.0. The concept DOI is 10.5281/zenodo.24201583."
 }

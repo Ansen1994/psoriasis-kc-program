@@ -1,0 +1,459 @@
+{
+  "generated_at_utc": "2026-11-23T13:34:25.987Z",
+  "status": "GSE121212_CONDITIONAL_EXTERNAL_HOLDOUT_COMPLETED",
+  "protocol": "docs/route-a-protocol-v1-2026-11-23.md",
+  "implementation_freeze": "docs/route-a-gse121212-analysis-implementation-freeze-2026-11-23.md",
+  "cohort": "GSE121212",
+  "cohort_role": "conditional external holdout; not pristine or literature-unseen",
+  "patients": 27,
+  "samples": 54,
+  "preprocessing": {
+    "included_samples": "54",
+    "included_pairs": "27",
+    "raw_gene_rows": "31364",
+    "valid_named_gene_rows": "31364",
+    "duplicate_symbol_rows_summed": "2",
+    "all_zero_genes_removed": "0",
+    "normalized_genes": "31362",
+    "target_genes_written": "778",
+    "normalization": "edgeR_TMM",
+    "expression_transform": "logCPM_prior_count_2",
+    "duplicate_gene_rule": "sum_raw_counts_by_gene_symbol",
+    "pre_gene_filter": "row_sum_counts_gt_0",
+    "gene_filter_after_normalization": "none",
+    "tmm_norm_factor_min": "0.828360259457",
+    "tmm_norm_factor_median": "0.993167444913",
+    "tmm_norm_factor_max": "1.26294145228",
+    "edger_version": "4.4.2"
+  },
+  "model": {
+    "endpoint": "lesional=1 vs patient-matched nonlesional=0",
+    "cross_validation": "leave-one-patient-out",
+    "estimator": "nonnegative ridge logistic regression",
+    "lambda": 1,
+    "within_fold_standardization": true,
+    "baseline_features": [
+      "KC_pathway",
+      "Inflammatory",
+      "IFN_gamma",
+      "Proliferation"
+    ],
+    "bootstrap_replicates": 2000,
+    "baseline_seed": 2026112300,
+    "support_threshold": 0.03,
+    "coverage_threshold": 0.8
+  },
+  "baseline": {
+    "auc": 0.9039780521262003,
+    "auc_ci": [
+      0.8161865569272977,
+      0.9972565157750343
+    ],
+    "convergence_failures": 0
+  },
+  "feature_coverage": [
+    {
+      "feature_type": "baseline",
+      "feature_id": "KC_pathway",
+      "feature_label": "GOBP_KERATINOCYTE_DIFFERENTIATION",
+      "genes_declared": 179,
+      "genes_present": 167,
+      "genes_scored": 167,
+      "coverage_percent": "93.30",
+      "missing_genes": "KRT76;KRTAP6-1;KRTAP6-2;KRTAP6-3;LCE7A;LORICRIN;MACROH2A1;MACROH2A2;PLAAT4;REG3A;REG3G;SPRR5",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/c5.go.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "Inflammatory",
+      "feature_label": "HALLMARK_INFLAMMATORY_RESPONSE",
+      "genes_declared": 200,
+      "genes_present": 196,
+      "genes_scored": 196,
+      "coverage_percent": "98.00",
+      "missing_genes": "ICAM4;MEP1A;NPFFR2;SELENOS",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "IFN_gamma",
+      "feature_label": "HALLMARK_INTERFERON_GAMMA_RESPONSE",
+      "genes_declared": 200,
+      "genes_present": 196,
+      "genes_scored": 196,
+      "coverage_percent": "98.00",
+      "missing_genes": "MARCHF1;RIGI;TMT1B;WARS1",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "baseline",
+      "feature_id": "Proliferation",
+      "feature_label": "HALLMARK_E2F_TARGETS",
+      "genes_declared": 200,
+      "genes_present": 195,
+      "genes_scored": 195,
+      "coverage_percent": "97.50",
+      "missing_genes": "CNOT9;H2AX;H2AZ1;JPT1;MRE11",
+      "zero_variance_genes": "",
+      "source": "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "KC_program",
+      "feature_label": "Current 30-gene KC-proliferating program",
+      "genes_declared": 30,
+      "genes_present": 29,
+      "genes_scored": 29,
+      "coverage_percent": "96.67",
+      "missing_genes": "CCL27",
+      "zero_variance_genes": "",
+      "source": "data/signature/KC_proliferating_signature.csv",
+      "directions": "up;up;up;up;up;up;up;up;up;up;up;up;up;up;up;down;down;down;down;down;down;down;down;down;down;down;down;down;down;down"
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "RRDS",
+      "feature_label": "R-loop-related diagnostic signature",
+      "genes_declared": 8,
+      "genes_present": 8,
+      "genes_scored": 8,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "RiboSisRG",
+      "feature_label": "Ribosome-biogenesis-related six-gene model",
+      "genes_declared": 6,
+      "genes_present": 6,
+      "genes_scored": 6,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "TRGS",
+      "feature_label": "Treg-associated five-gene signature",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "IMscore",
+      "feature_label": "Immune-microenvironment five-gene score",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "Ferroptosis8",
+      "feature_label": "Ferroptosis-related eight-gene model",
+      "genes_declared": 8,
+      "genes_present": 7,
+      "genes_scored": 7,
+      "coverage_percent": "87.50",
+      "missing_genes": "CD24",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "Apoptosis5",
+      "feature_label": "Apoptosis-proliferation five-gene model",
+      "genes_declared": 5,
+      "genes_present": 5,
+      "genes_scored": 5,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "m6A10",
+      "feature_label": "m6A-regulator ten-gene model",
+      "genes_declared": 10,
+      "genes_present": 10,
+      "genes_scored": 10,
+      "coverage_percent": "100.00",
+      "missing_genes": "",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    },
+    {
+      "feature_type": "comparator",
+      "feature_id": "PLOS14",
+      "feature_label": "LASSO fourteen-gene lesion/nonlesional model",
+      "genes_declared": 14,
+      "genes_present": 13,
+      "genes_scored": 13,
+      "coverage_percent": "92.86",
+      "missing_genes": "CD24",
+      "zero_variance_genes": "",
+      "source": "data/benchmark/signature_registry.csv",
+      "directions": ""
+    }
+  ],
+  "comparators": {
+    "KC_program": {
+      "coverage_percent": 96.67,
+      "signature_auc": 0.99039780521262,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9574759945130316,
+      "delta_auc": 0.053497942386831254,
+      "delta_auc_ci": [
+        0,
+        0.11934156378600824
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 3.367822614001658
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "RRDS": {
+      "coverage_percent": 100,
+      "signature_auc": 0.9780521262002744,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9519890260631001,
+      "delta_auc": 0.04801097393689979,
+      "delta_auc_ci": [
+        0.00137174211248281,
+        0.10699588477366262
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 1.386160942928357
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "RiboSisRG": {
+      "coverage_percent": 100,
+      "signature_auc": 0.9684499314128944,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9423868312757202,
+      "delta_auc": 0.0384087791495199,
+      "delta_auc_ci": [
+        0,
+        0.08779149519890261
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 1.7361937499573163
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "TRGS": {
+      "coverage_percent": 100,
+      "signature_auc": 0.813443072702332,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9039780521262003,
+      "delta_auc": 0,
+      "delta_auc_ci": [
+        0,
+        0
+      ],
+      "status": "not_supported",
+      "direction": {
+        "pairs": 27,
+        "positive": 23,
+        "negative": 4,
+        "zero": 0,
+        "median": 0.4225613877495959
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "IMscore": {
+      "coverage_percent": 100,
+      "signature_auc": 0.943758573388203,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9135802469135802,
+      "delta_auc": 0.009602194787379892,
+      "delta_auc_ci": [
+        -0.008230452674897082,
+        0.02884087791495189
+      ],
+      "status": "not_supported",
+      "direction": {
+        "pairs": 27,
+        "positive": 26,
+        "negative": 1,
+        "zero": 0,
+        "median": 1.5520779149353299
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "Ferroptosis8": {
+      "coverage_percent": 87.5,
+      "signature_auc": 0.9396433470507545,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9163237311385459,
+      "delta_auc": 0.012345679012345623,
+      "delta_auc_ci": [
+        0,
+        0.03155006858710563
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 0.8034361220061126
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "Apoptosis5": {
+      "coverage_percent": 100,
+      "signature_auc": 0.9753086419753086,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9492455418381345,
+      "delta_auc": 0.04526748971193417,
+      "delta_auc_ci": [
+        0,
+        0.09876543209876543
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 1.7006697630524605
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "m6A10": {
+      "coverage_percent": 100,
+      "signature_auc": 0.438957475994513,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9026063100137174,
+      "delta_auc": -0.001371742112482921,
+      "delta_auc_ci": [
+        -0.012345679012345734,
+        0
+      ],
+      "status": "not_supported",
+      "direction": {
+        "pairs": 27,
+        "positive": 13,
+        "negative": 14,
+        "zero": 0,
+        "median": -0.004950134311010601
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    },
+    "PLOS14": {
+      "coverage_percent": 92.86,
+      "signature_auc": 0.9807956104252401,
+      "baseline_auc": 0.9039780521262003,
+      "combined_auc": 0.9506172839506173,
+      "delta_auc": 0.04663923182441698,
+      "delta_auc_ci": [
+        0,
+        0.10425240054869689
+      ],
+      "status": "uncertain",
+      "direction": {
+        "pairs": 27,
+        "positive": 27,
+        "negative": 0,
+        "zero": 0,
+        "median": 1.9162191726935427
+      },
+      "convergence_failures": {
+        "baseline": 0,
+        "combined": 0
+      }
+    }
+  },
+  "status_counts": {
+    "uncertain": 6,
+    "not_supported": 3
+  },
+  "input_sha256": {
+    "metadata": "5E70D1F4D733164465471DBC44B052BE9314660150EC1BCDFEB6AE4CE002C2DA",
+    "expression": "0F37CF37F805AA19FBB3B91BDFCBD21E672054F9C5D27CA98161341D7CA62F52",
+    "preprocessing": "B5C1B5DFBD7C11EFB5E1958AC45D5069E56A51E47803D66841D36900B86606A5",
+    "program": "EB4AF778144E53F510A5474C2FF59C104BCD739A38B0A601F3377248B76CFFF2",
+    "registry": "638ABF2F0B6457F6D6CA407DAEAF313B96A7F4246283532BECA61926C7998184",
+    "go": "D063B43D3E12CEFDBC2E9FC64DF703C3FA4D8B9FCFE6C1A482BE35267CA2598C",
+    "hallmark": "F22066AF72E215CCB7B89D88E492C07E1EEF17534C2CA7B0F9902CFECBBDD8E9",
+    "rawCounts": "BDCFD8FB24858B4D11A5BED16F8383BA5B9D1203F6855104FC38CE4F1A3E6CA6",
+    "seriesMatrix": "8EFE25BF924D7ED392216077AB0D75C2D1E65ADE36FBC8B09847E7BC61A8030A",
+    "implementation": "F9112A916BDBCAD04594B63FF2DFC34F03D5BAA133FA020C19DECD808E33DAF9",
+    "preprocessingScript": "FE0808C717BF3CAA3BD2484E34882EA7049D588CCF0C4EEC21C35073D8F16F46",
+    "benchmarkScript": "8BDA8E06A06521CD170AAC80A805444DB1977E780E1334936E48D30CC080ED92"
+  },
+  "caveats": [
+    "GSE121212 is the primary cohort of PMID 30641038 and has been used as a 27-pair held-out replication in 2026 preprint DOI 10.64898/2026.07.19.739418; it is not literature-unseen.",
+    "GSE34248 was excluded because it is a GSE41664 SubSeries with 28/28 GSM overlap.",
+    "AUC is descriptive and does not establish diagnostic accuracy, clinical utility, causality, or a unique biomarker.",
+    "The Delta AUC threshold is a prespecified benchmark criterion, not a clinical decision threshold.",
+    "Only one conditional external bulk cohort is available; this is not multi-cohort external confirmation."
+  ]
+}

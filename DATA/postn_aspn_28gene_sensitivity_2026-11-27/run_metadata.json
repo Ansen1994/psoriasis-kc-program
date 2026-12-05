@@ -1,0 +1,57 @@
+{
+  "analysis": "POSTN/ASPN exclusion and 28-gene score sensitivity",
+  "date": "2026-11-27",
+  "role": "sensitivity_analysis_not_primary_analysis",
+  "cohorts": [
+    {
+      "cohort": "GSE14905",
+      "pairs": 28,
+      "samples": 56,
+      "standardization": "GSE13355 frozen mean/SD",
+      "genes_30_used": 30,
+      "genes_28_used": 28
+    },
+    {
+      "cohort": "GSE41664",
+      "pairs": 53,
+      "samples": 106,
+      "standardization": "GSE13355 frozen mean/SD",
+      "genes_30_used": 30,
+      "genes_28_used": 28
+    },
+    {
+      "cohort": "GSE6710",
+      "pairs": 13,
+      "samples": 26,
+      "standardization": "cohort-internal z",
+      "genes_30_used": 26,
+      "genes_28_used": 24
+    },
+    {
+      "cohort": "GSE154200",
+      "pairs": 88,
+      "samples": 176,
+      "standardization": "edgeR TMM log-CPM prior.count=2; cohort-internal z",
+      "genes_30_used": 30,
+      "genes_28_used": 28
+    }
+  ],
+  "scoring": "mean(z_up)-mean(z_down); up=15 genes; down=13 genes after exclusion",
+  "bootstrap": {
+    "replicates": 2000,
+    "unit": "complete patient pair",
+    "seed": 20261127
+  },
+  "comparison": [
+    "AUC30",
+    "AUC28",
+    "DeltaAUC with patient bootstrap CI",
+    "sample Spearman",
+    "patient delta Spearman",
+    "direction agreement",
+    "paired Wilcoxon"
+  ],
+  "command": "<RSCRIPT> .\\scripts\\postn_aspn_28gene_score_sensitivity.R",
+  "run_root": "<PROJECT_ROOT>",
+  "decision": "No dedicated DecontX/SoupX required for the narrow POSTN/ASPN question; run only under documented escalation criteria."
+}

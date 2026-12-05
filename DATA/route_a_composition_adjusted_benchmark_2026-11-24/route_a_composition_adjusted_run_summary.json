@@ -1,0 +1,41 @@
+{
+  "generated_at_utc": "2026-11-23T18:24:12.288Z",
+  "frozen_amendment": "docs/route-a-cell-composition-adjustment-amendment-2026-11-24.md",
+  "input_sha256": {
+    "composition_long": "A680FF2DDC70624345D00C6F74154430CF9A9A8FEEA318303F6466921C8432F9",
+    "composition_audit": "978CF5ACED4D43E6ABB5C193BD79C209605C0B650FDFDB700DDF6AD6E8D99B9C",
+    "unified_scores": "47F6DA0345BB9972BE70E579643F1B1EDD1E23E5A40ADA578C8FE821D18AF5C7",
+    "gse121212_scores": "1C19D67246343302764AD49E60FAFBFCA9DDD6A6377135E36DCD4A053752A345",
+    "gse201827_scores": "EA57BEAC1A6589E13D472319566BA4FF830E5F43B5232EE3A2A3A635ABCE4F62"
+  },
+  "design": {
+    "cohorts": 6,
+    "samples": 548,
+    "patients": 274,
+    "methods": [
+      "MuSiC",
+      "NNLS"
+    ],
+    "panels": [
+      "strict_state",
+      "broad_compartment"
+    ],
+    "cells": 24,
+    "lambda": 1,
+    "cross_validation": "leave-one-patient-out",
+    "bootstrap_replicates": 2000,
+    "bootstrap_unit": "patient pair; fixed out-of-fold predictions; no refitting",
+    "seed_rule": "2026112400 + cohort_index*100 + panel_index*20 + method_index*10"
+  },
+  "status_counts": {
+    "uncertain": 17,
+    "supported": 4,
+    "not_evaluable_auc_ceiling": 2,
+    "not_supported": 1
+  },
+  "method_comparison_counts": {
+    "concordant": 6,
+    "method_dependent": 6
+  },
+  "merged_ready": true
+}

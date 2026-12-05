@@ -1,0 +1,37 @@
+parameter,value,applies_to
+signature_genes,30,all cohorts
+signature_up,15,all cohorts
+signature_down,15,all cohorts
+signature_hash,eb4af778144e53f510a5474c2ff59c104bcd739a38b0a601f3377248b76cfff2,KC_proliferating_signature.csv
+paired_endpoint,lesional sample coded 1 and nonlesional sample coded 0 within the same patient,four-cohort increment
+GSE14905_pairs,28,GSE14905
+GSE41664_pairs,53,GSE41664
+GSE6710_pairs,13,GSE6710
+GSE154200_pairs,88,GSE154200
+combined_pairs,182,four-cohort increment
+combined_samples,364,four-cohort increment
+baseline_Core4,KRT16 plus HALLMARK_INFLAMMATORY_RESPONSE plus HALLMARK_INTERFERON_GAMMA_RESPONSE plus HALLMARK_E2F_TARGETS,increment
+baseline_GO4,GOBP_KERATINOCYTE_DIFFERENTIATION plus the other three Core4 features,increment sensitivity
+model,nonnegative ridge logistic regression with unpenalized intercept,increment
+lambda,1.0,increment
+cross_validation,patient-level leave-one-pair-out,increment
+bootstrap_replicates,2000,patient-level percentile CI
+minimum_meaningful_delta_auc,0.03,protocol-defined increment threshold; no public preregistration identifier supplied
+supported_rule,95% CI lower bound >= 0.03,classification
+not_supported_rule,95% CI upper bound < 0.03,classification
+expected_model_comparisons,8,four cohorts by two baselines
+convergence_failures,0,frozen run
+primary_paired_test,two-sided exact Wilcoxon signed-rank test,four primary paired cohorts
+GSE14905_exact_p,7.45058059692384e-09,28 complete pairs
+GSE41664_exact_p,2.22044604925031e-16,53 complete pairs
+GSE6710_exact_p,0.000244140625,13 complete pairs
+GSE154200_exact_p,6.46234853557052e-27,88 complete pairs
+primary_zero_differences,0,four primary paired cohorts
+primary_tied_absolute_ranks,0,four primary paired cohorts
+prespecification_evidence,no public preregistration record located,reporting boundary
+analysis_archive_label,v1.2.0,public software release tag v1.2.0
+composition_adjustment,strict and broad cell-composition panels; ALR reference Fibroblast; MuSiC and NNLS,route-A composition sensitivity
+composition_auc_ceiling,0.999999,status classification
+A3_disease_context,"GSE121212 AD is a same-data contextual audit, not independent disease validation",A3 specificity audit
+cellcycle_partial_correlation,within-KC-cluster Spearman ranks residualized on donor factor,GSE173706 exploratory audit
+public_release_status,GitHub release tag v1.2.0 archived by Zenodo;version DOI cited from the Zenodo record for this release

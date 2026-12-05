@@ -1,0 +1,14 @@
+feature_type,feature_id,feature_label,genes_declared,genes_present,genes_scored,coverage_percent,missing_genes,zero_variance_genes,source,directions
+baseline,KC_pathway,GOBP_KERATINOCYTE_DIFFERENTIATION,179,167,167,93.30,KRT76;KRTAP6-1;KRTAP6-2;KRTAP6-3;LCE7A;LORICRIN;MACROH2A1;MACROH2A2;PLAAT4;REG3A;REG3G;SPRR5,,sources/raw/msigdb/c5.go.v2025.1.Hs.symbols.gmt,
+baseline,Inflammatory,HALLMARK_INFLAMMATORY_RESPONSE,200,196,196,98.00,ICAM4;MEP1A;NPFFR2;SELENOS,,sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt,
+baseline,IFN_gamma,HALLMARK_INTERFERON_GAMMA_RESPONSE,200,196,196,98.00,MARCHF1;RIGI;TMT1B;WARS1,,sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt,
+baseline,Proliferation,HALLMARK_E2F_TARGETS,200,195,195,97.50,CNOT9;H2AX;H2AZ1;JPT1;MRE11,,sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt,
+comparator,KC_program,Current 30-gene KC-proliferating program,30,29,29,96.67,CCL27,,data/signature/KC_proliferating_signature.csv,up;up;up;up;up;up;up;up;up;up;up;up;up;up;up;down;down;down;down;down;down;down;down;down;down;down;down;down;down;down
+comparator,RRDS,R-loop-related diagnostic signature,8,8,8,100.00,,,data/benchmark/signature_registry.csv,
+comparator,RiboSisRG,Ribosome-biogenesis-related six-gene model,6,6,6,100.00,,,data/benchmark/signature_registry.csv,
+comparator,TRGS,Treg-associated five-gene signature,5,5,5,100.00,,,data/benchmark/signature_registry.csv,
+comparator,IMscore,Immune-microenvironment five-gene score,5,5,5,100.00,,,data/benchmark/signature_registry.csv,
+comparator,Ferroptosis8,Ferroptosis-related eight-gene model,8,7,7,87.50,CD24,,data/benchmark/signature_registry.csv,
+comparator,Apoptosis5,Apoptosis-proliferation five-gene model,5,5,5,100.00,,,data/benchmark/signature_registry.csv,
+comparator,m6A10,m6A-regulator ten-gene model,10,10,10,100.00,,,data/benchmark/signature_registry.csv,
+comparator,PLOS14,LASSO fourteen-gene lesion/nonlesional model,14,13,13,92.86,CD24,,data/benchmark/signature_registry.csv,

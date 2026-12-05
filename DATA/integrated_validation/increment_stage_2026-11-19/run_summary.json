@@ -1,0 +1,183 @@
+{
+  "generatedAt": "2026-11-18T18:05:44.131Z",
+  "status": "KC_PROGRAM_INCREMENT_COMPLETED",
+  "scope": "Four-cohort D2 benchmark of a fixed positive-direction 30-gene KC-proliferating program against simple KRT16/GO/Hallmark biology baselines. No manuscript, cover letter, submission package, payment, or upload was changed.",
+  "endpoint": "D2: lesional skin = 1 and paired nonlesional skin from the same patient = 0.",
+  "rules": {
+    "signature": "30-gene program fixed before this analysis; positive direction preserved; no gene reselection or sign reversal.",
+    "programCoverage": "Program coverage is taken from the frozen scoring audit for each cohort. Baseline feature coverage is calculated independently from the expression matrix used in this benchmark.",
+    "coreBaseline": "KRT16 + HALLMARK_INFLAMMATORY_RESPONSE + HALLMARK_INTERFERON_GAMMA_RESPONSE + HALLMARK_E2F_TARGETS.",
+    "sensitivityBaseline": "GOBP_KERATINOCYTE_DIFFERENTIATION replaces KRT16; the other three features are unchanged.",
+    "model": "Nonnegative ridge logistic regression, unpenalized intercept, lambda=1.",
+    "crossValidation": "Leave-one-patient-out; both paired samples from the held-out patient are excluded from training.",
+    "uncertainty": "Patient-level bootstrap, 2000 replicates, percentile 95% CI.",
+    "decisionRule": "Increment supported only if the Delta AUC 95% CI lower bound is >= 0.03; not_supported if the upper bound is < 0.03; otherwise uncertain.",
+    "interpretationLimit": "This is a task-matched benchmark, not proof of a unique diagnostic biomarker, clinical utility, treatment response, or biological redundancy."
+  },
+  "totals": {
+    "pairs": 182,
+    "samples": 364
+  },
+  "cohorts": {
+    "GSE14905": {
+      "pairs": 28,
+      "samples": 56,
+      "original_program_auc": "1.000000",
+      "core4": {
+        "baseline_auc": "0.609694",
+        "combined_auc": "0.996173",
+        "delta_auc": "0.386480",
+        "delta_ci": [
+          "0.198948",
+          "0.574011"
+        ],
+        "status": "supported"
+      },
+      "go4": {
+        "baseline_auc": "0.678571",
+        "combined_auc": "0.996173",
+        "delta_auc": "0.317602",
+        "delta_ci": [
+          "0.161958",
+          "0.478316"
+        ],
+        "status": "supported"
+      },
+      "coverage": {
+        "KC_program": "30/30",
+        "KRT16": "1/1",
+        "KC_pathway": "148/179",
+        "Inflammatory": "199/200",
+        "IFN_gamma": "196/200",
+        "Proliferation": "195/200"
+      }
+    },
+    "GSE41664": {
+      "pairs": 53,
+      "samples": 106,
+      "original_program_auc": "0.997864",
+      "core4": {
+        "baseline_auc": "0.831613",
+        "combined_auc": "0.995728",
+        "delta_auc": "0.164115",
+        "delta_ci": [
+          "0.073683",
+          "0.265584"
+        ],
+        "status": "supported"
+      },
+      "go4": {
+        "baseline_auc": "0.789249",
+        "combined_auc": "0.995728",
+        "delta_auc": "0.206479",
+        "delta_ci": [
+          "0.134567",
+          "0.279824"
+        ],
+        "status": "supported"
+      },
+      "coverage": {
+        "KC_program": "30/30",
+        "KRT16": "1/1",
+        "KC_pathway": "148/179",
+        "Inflammatory": "198/200",
+        "IFN_gamma": "196/200",
+        "Proliferation": "195/200"
+      }
+    },
+    "GSE6710": {
+      "pairs": 13,
+      "samples": 26,
+      "original_program_auc": "1.000000",
+      "core4": {
+        "baseline_auc": "1.000000",
+        "combined_auc": "1.000000",
+        "delta_auc": "0.000000",
+        "delta_ci": [
+          "0.000000",
+          "0.000000"
+        ],
+        "status": "not_supported"
+      },
+      "go4": {
+        "baseline_auc": "1.000000",
+        "combined_auc": "1.000000",
+        "delta_auc": "0.000000",
+        "delta_ci": [
+          "0.000000",
+          "0.000000"
+        ],
+        "status": "not_supported"
+      },
+      "coverage": {
+        "KC_program": "26/30",
+        "KRT16": "1/1",
+        "KC_pathway": "118/179",
+        "Inflammatory": "193/200",
+        "IFN_gamma": "179/200",
+        "Proliferation": "186/200"
+      }
+    },
+    "GSE154200": {
+      "pairs": 88,
+      "samples": 176,
+      "original_program_auc": "0.990702",
+      "core4": {
+        "baseline_auc": "0.986312",
+        "combined_auc": "0.989282",
+        "delta_auc": "0.002970",
+        "delta_ci": [
+          "-0.000129",
+          "0.007619"
+        ],
+        "status": "not_supported"
+      },
+      "go4": {
+        "baseline_auc": "0.965522",
+        "combined_auc": "0.984892",
+        "delta_auc": "0.019370",
+        "delta_ci": [
+          "0.007619",
+          "0.033578"
+        ],
+        "status": "uncertain"
+      },
+      "coverage": {
+        "KC_program": "30/30",
+        "KRT16": "1/1",
+        "KC_pathway": "171/179",
+        "Inflammatory": "197/200",
+        "IFN_gamma": "194/200",
+        "Proliferation": "195/200"
+      }
+    }
+  },
+  "convergenceFailures": 0,
+  "bootstrapReplicates": 2000,
+  "inputs": {
+    "data/signature/KC_proliferating_signature.csv": "EB4AF778144E53F510A5474C2FF59C104BCD739A38B0A601F3377248B76CFFF2",
+    "data/integrated_validation/paired_patient_scores.csv": "9E42809A399C665879644639E91F59B7F7B3AD659080735B005493986E5398B1",
+    "data/integrated_validation/gene_probe_coverage.csv": "E05CD94105CE31D0A77DEC3704463EE4D9215A20834FDDA1716EFA5AA5205639",
+    "data/signature/GSE14905_holdout_score.csv": "0C1FBED6E6660B57B063CA425FFB38FA7C77BE98605D9023CCD2B1B747AD505D",
+    "data/benchmark/score_stage_independent/GSE154200/target_gene_logcpm.csv": "09B374ED0B3C1B150785BAC1716A34298AADCF7B22DEA5726887271FF86DCEBD",
+    "data/benchmark/score_stage_independent/GSE154200/D2_sample_metadata.csv": "C92EAD0C0D7935378D02218065C51A75B3AB46667570AC3C0E06C8BF92B68A45",
+    "data/benchmark/score_stage_independent/GSE154200/increment_stage/D2_sample_scores.csv": "98E767DD99FAC2890791041BFCB7A7C5A0486F59545B5F1468FF9A87CC75CE29",
+    "sources/raw/GPL570/GPL570.annot.gz": "D7CD44352127B1E34F3A720EBEA86093EF255A38F1612A85A2962B71BDE8F394",
+    "sources/raw/GPL96/GPL96_full.txt": "34E01F9A175DC3927F8BD0F8301B164DCB6540BA26FFA360540AE597A360752C",
+    "sources/raw/msigdb/c5.go.v2025.1.Hs.symbols.gmt": "D063B43D3E12CEFDBC2E9FC64DF703C3FA4D8B9FCFE6C1A482BE35267CA2598C",
+    "sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt": "F22066AF72E215CCB7B89D88E492C07E1EEF17534C2CA7B0F9902CFECBBDD8E9",
+    "sources/raw/GSE14905/GSE14905_series_matrix.txt.gz": "72A61FB743B5BB5CEBD7951DAC379A50BAD0AA9E4D9C0544AEA4A72B7547DCB5",
+    "sources/raw/GSE41664/GSE41664_series_matrix.txt.gz": "7D018599BE5EEE4145BDB278134893E9C28B8CE706BD78ACDD39C81F74ED7201",
+    "sources/raw/GSE6710/GSE6710_series_matrix.txt.gz": "63BB236A3BFF35DEDE8B9DF5DBACE9EEB5A83119A04B6A4AE295C25EA616AC79"
+  },
+  "outputs": {
+    "coverage": "data/integrated_validation/increment_stage_2026-11-19/baseline_gene_coverage.csv",
+    "sampleScores": "data/integrated_validation/increment_stage_2026-11-19/sample_level_scores.csv",
+    "featureAuc": "data/integrated_validation/increment_stage_2026-11-19/feature_auc.csv",
+    "modelMetrics": "data/integrated_validation/increment_stage_2026-11-19/increment_model_metrics.csv",
+    "coefficientSummary": "data/integrated_validation/increment_stage_2026-11-19/increment_coefficient_summary.csv",
+    "predictions": "data/integrated_validation/increment_stage_2026-11-19/increment_patient_predictions_long.csv",
+    "convergenceFailures": "data/integrated_validation/increment_stage_2026-11-19/model_convergence_failures.csv"
+  },
+  "runtimeSeconds": 5.416
+}

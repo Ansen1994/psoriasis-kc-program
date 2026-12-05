@@ -1,0 +1,15 @@
+resource,role,expected_path,scope_note
+GSE14905,paired bulk cohort,sources/raw/GSE14905/GSE14905_series_matrix.txt.gz,28 complete pairs; held-out score file
+GSE41664,paired bulk cohort,sources/raw/GSE41664/GSE41664_series_matrix.txt.gz,53 complete pairs; frozen GSE13355 parameters
+GSE6710,paired bulk cohort,sources/raw/GSE6710/GSE6710_series_matrix.txt.gz,13 complete pairs; 26 mapped signature genes
+GSE154200,paired bulk cohort,data/benchmark/score_stage_independent/GSE154200/target_gene_logcpm.csv,88 complete pairs; prepared TMM log-CPM matrix
+GPL570,platform annotation,sources/raw/GPL570/GPL570.annot.gz,Gene Symbol mapping
+GPL96,platform annotation,sources/raw/GPL96/GPL96_full.txt,Gene Symbol mapping
+MSigDB c5.go.v2025.1.Hs.symbols.gmt,pathway reference,sources/raw/msigdb/c5.go.v2025.1.Hs.symbols.gmt,GOBP_KERATINOCYTE_DIFFERENTIATION
+MSigDB h.all.v2025.1.Hs.symbols.gmt,pathway reference,sources/raw/msigdb/h.all.v2025.1.Hs.symbols.gmt,HALLMARK_INFLAMMATORY_RESPONSE; HALLMARK_INTERFERON_GAMMA_RESPONSE; HALLMARK_E2F_TARGETS
+signature,derived locked definition,data/signature/KC_proliferating_signature.csv,30 genes; 15 up and 15 down
+paired scores,derived integrated scores,data/integrated_validation/paired_patient_scores.csv,Sample and patient-paired scores for the four-cohort benchmark
+gene probe coverage,derived platform mapping,data/integrated_validation/gene_probe_coverage.csv,Probe and gene coverage audit
+GSE14905 holdout score,derived held-out scores,data/signature/GSE14905_holdout_score.csv,Input for GSE14905 incremental comparison
+GSE154200 metadata,derived sample metadata,data/benchmark/score_stage_independent/GSE154200/D2_sample_metadata.csv,Paired sample labels
+GSE154200 frozen scores,derived frozen scores,data/benchmark/score_stage_independent/GSE154200/increment_stage/D2_sample_scores.csv,Prepared locked-program scores

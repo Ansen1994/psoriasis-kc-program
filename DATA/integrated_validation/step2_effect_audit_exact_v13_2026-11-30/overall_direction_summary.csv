@@ -1,0 +1,2 @@
+"n_cohorts","n_pairs","n_positive","n_negative","n_zero","expected_direction_pct","interpretation"
+4,182,182,0,0,100,"Direction-only summary; continuous deltas are not pooled across scoring scales."

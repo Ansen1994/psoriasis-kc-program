@@ -1,0 +1,4 @@
+"cohort","score_method","n_samples","n_lesional","n_nonlesional","n_pairs","n_up_used","n_down_used","n_genes_used","auc","auc_ci_low","auc_ci_high","median_paired_delta","mean_paired_delta","paired_wilcox_p","n_pairs_positive","paired_direction_pct","paired_dz","n_common_genes_total","score_transform"
+"GSE41664","all_cohort_common_genes",106,53,53,53,13,13,26,0.99750800996796,0.993272629471745,1,4.06494199140227,3.91532776025256,2.22044604925031e-16,53,100,3.4774390033961,26,"log2(pmax(intensity, 1)); GSE13355 frozen means/SDs"
+"GSE6710","all_cohort_common_genes",26,13,13,13,13,13,26,1,1,1,2.46434804438849,2.48777834630574,0.000244140625,13,100,5.05085017205864,26,"log2(pmax(intensity, 1)); cohort gene-wise z"
+"GSE154200","all_cohort_common_genes",176,88,88,88,13,13,26,0.990960743801653,0.979400265804323,1,2.9231608939097,2.73436694732088,6.46234853557052e-27,88,100,3.00467297943146,26,"edgeR TMM log-CPM prior.count=2; cohort gene-wise z"

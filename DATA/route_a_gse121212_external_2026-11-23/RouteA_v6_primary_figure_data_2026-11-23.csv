@@ -1,0 +1,46 @@
+"cohort","cohort_role","signature_id","signature_label","status","baseline_auc","combined_auc","delta_auc","delta_auc_ci_low","delta_auc_ci_high","coverage_percent","patients","samples"
+"GSE14905","A1 development and boundary discovery","KC_program","KC program (current 30 genes)","supported",0.678571,0.996173,0.317602,0.165816,0.488552,100,28,56
+"GSE14905","A1 development and boundary discovery","RRDS","RRDS (R-loop-related)","supported",0.678571,0.933673,0.255102,0.104592,0.408195,100,28,56
+"GSE14905","A1 development and boundary discovery","RiboSisRG","RiboSisRG (ribosome-biogenesis)","supported",0.678571,0.98852,0.309949,0.156792,0.468144,100,28,56
+"GSE14905","A1 development and boundary discovery","TRGS","TRGS (Treg-associated)","supported",0.678571,0.858418,0.179847,0.063776,0.298469,100,28,56
+"GSE14905","A1 development and boundary discovery","IMscore","IMscore (immune microenvironment)","supported",0.678571,0.979592,0.30102,0.147959,0.456665,100,28,56
+"GSE14905","A1 development and boundary discovery","Ferroptosis8","Ferroptosis8","supported",0.678571,0.905612,0.227041,0.082908,0.382653,100,28,56
+"GSE14905","A1 development and boundary discovery","Apoptosis5","Apoptosis5","supported",0.678571,0.945153,0.266582,0.131282,0.409439,100,28,56
+"GSE14905","A1 development and boundary discovery","m6A10","m6A10","not_supported",0.678571,0.678571,0,0,0,100,28,56
+"GSE14905","A1 development and boundary discovery","PLOS14","PLOS14 (LASSO model)","supported",0.678571,0.997449,0.318878,0.163265,0.484694,100,28,56
+"GSE41664","A1 development and boundary discovery","KC_program","KC program (current 30 genes)","supported",0.789249,0.995728,0.206479,0.134559,0.283749,100,53,106
+"GSE41664","A1 development and boundary discovery","RRDS","RRDS (R-loop-related)","supported",0.789249,0.935564,0.146315,0.081871,0.212896,100,53,106
+"GSE41664","A1 development and boundary discovery","RiboSisRG","RiboSisRG (ribosome-biogenesis)","supported",0.789249,0.958348,0.169099,0.098594,0.242818,100,53,106
+"GSE41664","A1 development and boundary discovery","TRGS","TRGS (Treg-associated)","not_supported",0.789249,0.789249,0,0,0,100,53,106
+"GSE41664","A1 development and boundary discovery","IMscore","IMscore (immune microenvironment)","supported",0.789249,0.956212,0.166963,0.098247,0.23924,100,53,106
+"GSE41664","A1 development and boundary discovery","Ferroptosis8","Ferroptosis8","uncertain",0.789249,0.812745,0.023496,-0.019945,0.074048,100,53,106
+"GSE41664","A1 development and boundary discovery","Apoptosis5","Apoptosis5","supported",0.789249,0.940904,0.151655,0.082948,0.225356,100,53,106
+"GSE41664","A1 development and boundary discovery","m6A10","m6A10","not_supported",0.789249,0.789249,0,0,0,100,53,106
+"GSE41664","A1 development and boundary discovery","PLOS14","PLOS14 (LASSO model)","supported",0.789249,0.984692,0.195443,0.123167,0.26772,100,53,106
+"GSE154200","A1 development and boundary discovery","KC_program","KC program (current 30 genes)","uncertain",0.965522,0.984892,0.01937,0.007361,0.033707,100,88,176
+"GSE154200","A1 development and boundary discovery","RRDS","RRDS (R-loop-related)","not_supported",0.965522,0.971204,0.005682,-3e-06,0.012268,100,88,176
+"GSE154200","A1 development and boundary discovery","RiboSisRG","RiboSisRG (ribosome-biogenesis)","not_supported",0.965522,0.981405,0.015883,0.004261,0.029833,100,88,176
+"GSE154200","A1 development and boundary discovery","TRGS","TRGS (Treg-associated)","not_supported",0.965522,0.964618,-0.000904,-0.003487,0.001033,100,88,176
+"GSE154200","A1 development and boundary discovery","IMscore","IMscore (immune microenvironment)","not_supported",0.965522,0.975594,0.010072,0.002195,0.019241,80,88,176
+"GSE154200","A1 development and boundary discovery","Ferroptosis8","Ferroptosis8","not_supported",0.965522,0.97314,0.007619,-0.001033,0.017045,100,88,176
+"GSE154200","A1 development and boundary discovery","Apoptosis5","Apoptosis5","not_supported",0.965522,0.972624,0.007102,-0.000517,0.016271,100,88,176
+"GSE154200","A1 development and boundary discovery","m6A10","m6A10","not_supported",0.965522,0.965522,0,0,0,100,88,176
+"GSE154200","A1 development and boundary discovery","PLOS14","PLOS14 (LASSO model)","uncertain",0.965522,0.992381,0.02686,0.011493,0.044163,100,88,176
+"GSE6710","A1 development and boundary discovery","KC_program","KC program (current 30 genes)","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","RRDS","RRDS (R-loop-related)","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","RiboSisRG","RiboSisRG (ribosome-biogenesis)","not_evaluable",1,1,0,0,0,83.3,13,26
+"GSE6710","A1 development and boundary discovery","TRGS","TRGS (Treg-associated)","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","IMscore","IMscore (immune microenvironment)","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","Ferroptosis8","Ferroptosis8","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","Apoptosis5","Apoptosis5","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","m6A10","m6A10","not_evaluable",1,1,0,0,0,100,13,26
+"GSE6710","A1 development and boundary discovery","PLOS14","PLOS14 (LASSO model)","not_evaluable",1,1,0,0,0,85.7,13,26
+"GSE121212","Conditional external holdout","KC_program","KC program (current 30 genes)","uncertain",0.903978,0.957476,0.053498,0,0.119342,96.67,27,54
+"GSE121212","Conditional external holdout","RRDS","RRDS (R-loop-related)","uncertain",0.903978,0.951989,0.048011,0.001372,0.106996,100,27,54
+"GSE121212","Conditional external holdout","RiboSisRG","RiboSisRG (ribosome-biogenesis)","uncertain",0.903978,0.942387,0.038409,0,0.087791,100,27,54
+"GSE121212","Conditional external holdout","TRGS","TRGS (Treg-associated)","not_supported",0.903978,0.903978,0,0,0,100,27,54
+"GSE121212","Conditional external holdout","IMscore","IMscore (immune microenvironment)","not_supported",0.903978,0.91358,0.009602,-0.00823,0.028841,100,27,54
+"GSE121212","Conditional external holdout","Ferroptosis8","Ferroptosis8","uncertain",0.903978,0.916324,0.012346,0,0.03155,87.5,27,54
+"GSE121212","Conditional external holdout","Apoptosis5","Apoptosis5","uncertain",0.903978,0.949246,0.045267,0,0.098765,100,27,54
+"GSE121212","Conditional external holdout","m6A10","m6A10","not_supported",0.903978,0.902606,-0.001372,-0.012346,0,100,27,54
+"GSE121212","Conditional external holdout","PLOS14","PLOS14 (LASSO model)","uncertain",0.903978,0.950617,0.046639,0,0.104252,92.86,27,54

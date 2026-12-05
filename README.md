@@ -1,59 +1,40 @@
-# Single-cell-informed keratinocyte state remodeling and a 30-gene KC-proliferating program score in psoriasis
+# Psoriasis KC proliferating-program reproducibility release
 
-Analysis code accompanying the manuscript submitted to *Scientific Reports*.
+Public analysis code and frozen derived resources for the manuscript:
 
-Version 1.1.1 (2026-11-15): the locked panel uses **CHI3L2** instead of F3.
-The selection rule now requires the bulk direction to be concordant with the
-single-cell direction; F3 was excluded because it was up in the single-cell
-state but down in all three bulk cohorts. The full pipeline was rerun, and the
-two-cohort-locked 30-gene score has 15 up and 15 down genes.
+**A single-cell-informed proliferating-keratinocyte program provides a reproducible readout of psoriatic lesional state**
 
-Version 1.1.1 adds the missing-gene sensitivity analysis (script 49), the exact
-R/package environment record (script 50 and `sessionInfo_analysis_environment.txt`),
-and revised Figure 3 legends. The scientific 30-gene panel is unchanged from 1.1.0.
+Huiyu Zhang and Dongmei Shi
 
-## Data sources (public)
+## Release
 
-GSE228421 (single-cell discovery), GSE13355 and GSE30999 (discovery bulk),
-GSE14905 (held-out bulk), GSE173706 (independent single-cell validation),
-GSE202011 (spatial validation), GSE78097 (severity boundary), GSE212476
-(IL-17A treatment cohort).
+- Version: **v1.2.0**
+- Release date: **2026-12-05**
+- Repository: https://github.com/Ansen1994/psoriasis-kc-program
+- Concept DOI: **10.5281/zenodo.24201583**
+- Version DOI: cited from the Zenodo record associated with GitHub release tag `v1.2.0`
 
-Download the processed matrices from NCBI GEO into `sources/raw/<GSE>/`.
+This release is synchronized with the BMC Medical Genomics submission archive (`Additional file 15`). The archived code includes the locked 30-gene KC-proliferating program, four-cohort exact paired tests, GSE201827 exploratory audit, Route-A/A3 sensitivity analyses, cell-composition and cell-cycle audits, figure-generation scripts, frozen parameters, run manifests, and R session records.
 
-## Environment
+## Main contents
 
-- R 4.4.2
-- Seurat 5.3.0/SeuratObject 5.1.0, Harmony 1.2.3, edgeR 4.4.2, limma 3.62.2
-- pROC 1.19.1, GEOquery 2.74.0, GSVA 2.0.7, rhdf5 2.50.2, nnls 1.6
-- ggplot2 4.0.3, patchwork 1.3.0, data.table 1.16.4
-- The complete environment record is in `sessionInfo_analysis_environment.txt`.
+- `analysis/`: analysis and figure-generation code.
+- `DATA/`: frozen derived inputs and outputs used by the reported audits.
+- `docs/`: protocols, amendments, implementation freezes, and validation notes.
+- `REPORTS/`: human-readable analysis and revision reports.
+- `SESSION_INFO/`: recorded analysis environments.
+- `HISTORY/`: superseded metadata retained for provenance only.
+- `INPUT_DATA_MANIFEST_v1.2.0.csv`: public inputs and frozen derived dependencies.
+- `PARAMETER_FREEZE_v1.2.0.csv`: locked scoring, benchmark, and audit parameters.
+- `RUN_MANIFEST_v1.2.0.csv`: script hashes and primary frozen outputs.
+- `ARCHIVE_MANIFEST.csv`: SHA-256 integrity manifest.
 
-## Script order
+## Reproducibility boundary
 
-| Script | Purpose |
-|---|---|
-| 01-16 | feasibility, cohort metadata, bulk differential expression |
-| 17-22 | GSE228421 single-cell processing, annotation, KC states, DC subset |
-| 23 | 30-gene signature locked on GSE13355 + GSE30999, with single-cell direction concordance |
-| 24-26 | state localization, robustness, Figure 3 |
-| 27-31 | Figures 1-2, severity boundary, GSE173706 validation |
-| 32-36 | spatial validation, permutation, gene-level concordance |
-| 37 | GSE173706 de novo KC-state reannotation (Figure S10) |
-| 38 | GSE212476 treatment response (Figure 4) |
-| 40 | head-to-head AUC comparison (Figure S11) |
-| 41 | GSVA Hallmark correlation (Figure S12) |
-| 42 | relaxed-rule sensitivity and BH correction |
-| 43-44 | deconvolution (NNLS; Figure S13) |
-| 49 | 30-gene versus GSE212476-compatible 26-gene sensitivity analysis |
-| 50 | capture the exact R and package environment |
+Public GEO source matrices, platform annotations, and MSigDB resource files are not redistributed. Download them using the accessions and expected paths in `INPUT_DATA_MANIFEST_v1.2.0.csv`. Frozen processed inputs and outputs are included so reported tables can be checked without downloading the full raw matrices. Script 67 requires external GSE173706 raw matrices for full cell-level reconstruction.
 
-## Signature
-
-`signature_definition.csv` contains the locked 30 genes (15 up, 15 down),
-their direction, weight, single-cell median log2FC, and supporting cohorts.
-The up-regulated genes include CHI3L2; F3 is not in the locked panel.
+This is a reproducibility archive, not a preregistration record, diagnostic product, or clinical decision tool. The locked score is a reproducible program-level readout and is not a unique gene-level diagnostic signature, a causal mechanism, or a validated prospective clinical biomarker.
 
 ## License
 
-MIT (see LICENSE).
+MIT. See `LICENSE`.

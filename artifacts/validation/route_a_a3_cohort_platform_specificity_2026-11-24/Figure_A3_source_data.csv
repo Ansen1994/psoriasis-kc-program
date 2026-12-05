@@ -1,0 +1,17 @@
+panel,analysis_set,cohort,platform,patients,samples,estimate,ci_low,ci_high,status
+A,GSE14905,GSE14905,GPL570,28,56,0.317602,0.165816,0.488552,supported
+A,GSE41664,GSE41664,GPL570,53,106,0.206479,0.134559,0.283749,supported
+A,GSE6710,GSE6710,GPL96,13,26,0,0,0,not_evaluable_auc_ceiling
+A,GSE154200,GSE154200,RNA-seq,88,176,0.01937,0.007361,0.033707,uncertain
+A,GSE121212,GSE121212,RNA-seq,27,54,0.053498,0,0.119342,uncertain
+A,GSE201827,GSE201827,GPL570,65,130,0.030769,-0.011367,0.07645,uncertain
+B,none,none,"",261,,0.0957288659003831,,,supported=2;uncertain=3;not_supported=0;not_evaluable=1
+B,GSE14905,GSE14905,"",233,,0.069066,,,supported=1;uncertain=3;not_supported=0;not_evaluable=1
+B,GSE41664,GSE41664,"",208,,0.0675088798076923,,,supported=1;uncertain=3;not_supported=0;not_evaluable=1
+B,GSE6710,GSE6710,"",261,,0.0957288659003831,,,supported=2;uncertain=3;not_supported=0;not_evaluable=0
+B,GSE154200,GSE154200,"",173,,0.134570369942197,,,supported=2;uncertain=2;not_supported=0;not_evaluable=1
+B,GSE121212,GSE121212,"",234,,0.100601658119658,,,supported=2;uncertain=2;not_supported=0;not_evaluable=1
+B,GSE201827,GSE201827,"",196,,0.117271678571429,,,supported=2;uncertain=2;not_supported=0;not_evaluable=1
+C,AD all (27),AD all (27),"",27,54,0.0534979423868313,-0.00274348422496573,0.106995884773663,uncertain
+C,AD acute (21),AD acute (21),"",21,42,0.0249433106575964,-0.0136054421768708,0.0748299319727891,uncertain
+C,PSO reference (27),PSO reference (27),"",27,54,0.053498,0,0.119342,uncertain

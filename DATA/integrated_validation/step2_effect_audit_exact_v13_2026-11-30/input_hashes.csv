@@ -1,0 +1,6 @@
+"input","path","hash_algorithm","hash"
+"GSE14905","./data/signature/GSE14905_holdout_paired_delta.csv","sha256","f9e81ff1b9fc4c40f68699ec007e9b1f49b37b73a388b67012a7d359b8ffe2b7"
+"additional","./data/integrated_validation/paired_patient_scores.csv","sha256","9e42809a399c665879644639e91f59b7f7b3ad659080735b005493986e5398b1"
+"GSE14905_summary","./data/signature/GSE14905_holdout_paired_test.csv","sha256","a77ceb1f2279917f748c3a9e29fc6afd4e08223fdafa5ac3f558c46674114ac8"
+"additional_summary","./data/integrated_validation/cohort_score_summary.csv","sha256","65ac8e227834fa69c1a43b27c5872ac9d7f3002851a59cdf562ae338005dab34"
+"protocol","./docs/integrated-kc-analysis-protocol-v1-2026-11-19.md","sha256","04384b1955dde09d6e4466d7cf619179c8c9a916656573f696571fa7e35b084e"

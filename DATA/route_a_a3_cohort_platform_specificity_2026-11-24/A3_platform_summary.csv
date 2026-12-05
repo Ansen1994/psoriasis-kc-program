@@ -1,0 +1,4 @@
+platform,cohorts,cohort_count,pairs,delta_auc_min,delta_auc_max,supported,uncertain,not_supported,not_evaluable,all_estimates_nonnegative,interpretation
+GPL570,GSE14905;GSE41664;GSE201827,3,146,0.030769,0.317602,2,1,0,0,true,Both supported cohorts occur in GPL570; this platform also contains one uncertain patient-source cohort.
+GPL96,GSE6710,1,13,0,0,0,0,0,1,true,Does not contain a supported cohort.
+RNA-seq,GSE154200;GSE121212,2,115,0.01937,0.053498,0,2,0,0,true,Does not contain a supported cohort.

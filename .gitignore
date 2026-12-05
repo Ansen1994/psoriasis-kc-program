@@ -4,11 +4,11 @@
 .Rproj.user/
 *.Rproj
 
-# Raw and derived data (download from GEO; never commit)
-sources/raw/
+# Lowercase runtime data only; uppercase DATA/ is the reviewed public derived-data tree.
 data/
+!/DATA/
+!/DATA/**
 cache/
-artifacts/
 
 # Secrets (never commit)
 .env
@@ -18,7 +18,6 @@ artifacts/
 # Logs
 *.log
 logs/
-scripts/debug_meta.R
 
 # OS files
 .DS_Store

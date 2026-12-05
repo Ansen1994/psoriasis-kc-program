@@ -1,0 +1,8 @@
+Generated: 2026-12-01 02:01:26 CST
+KC cells analysed: 59882
+Clusters: 20
+S genes present: 43
+G2M genes present: 54
+Cycling score definition: max(S.Score, G2M.Score) from Seurat CellCycleScoring (cc.genes.updated.2019).
+Partial correlation method: within each cluster, rank-transform both scores, residualize ranks on donor factor, correlate residuals; t-test with df = n cells - n donors - 1.
+Analysis role: exploratory post hoc audit; not prespecified.

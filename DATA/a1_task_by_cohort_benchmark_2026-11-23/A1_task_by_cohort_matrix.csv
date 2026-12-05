@@ -1,0 +1,10 @@
+signature_id,signature_label,GSE14905,GSE41664,GSE6710,GSE154200
+KC_program,Current 30-gene KC-proliferating program score,supported,supported,not_evaluable,uncertain
+RRDS,R-loop-related diagnostic signature,supported,supported,not_evaluable,not_supported
+RiboSisRG,Ribosome-biogenesis-related six-gene model,supported,supported,not_evaluable,not_supported
+TRGS,Treg-associated five-gene signature,supported,not_supported,not_evaluable,not_supported
+IMscore,Immune-microenvironment five-gene score,supported,supported,not_evaluable,not_supported
+Ferroptosis8,Ferroptosis-related eight-gene model,supported,uncertain,not_evaluable,not_supported
+Apoptosis5,Apoptosis-proliferation five-gene model,supported,supported,not_evaluable,not_supported
+m6A10,m6A-regulator ten-gene model,not_supported,not_supported,not_evaluable,not_supported
+PLOS14,LASSO fourteen-gene lesion/nonlesional model,supported,supported,not_evaluable,uncertain

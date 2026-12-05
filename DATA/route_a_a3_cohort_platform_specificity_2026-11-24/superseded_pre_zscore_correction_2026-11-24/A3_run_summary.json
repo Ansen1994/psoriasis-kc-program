@@ -1,0 +1,129 @@
+{
+  "generated_at_utc": "2026-11-23T18:48:29.171Z",
+  "status": "A3_COMPLETED",
+  "design": {
+    "psoriasis_cohorts": 6,
+    "psoriasis_pairs": 274,
+    "psoriasis_samples": 548,
+    "ad_pairs": 27,
+    "ad_samples": 54,
+    "ad_acute_pairs": 21,
+    "ad_chronic_pairs": 6,
+    "lambda": 1,
+    "cross_validation": "leave-one-patient-out",
+    "bootstrap_replicates": 2000,
+    "seeds": {
+      "ad_main": 2026112441,
+      "ad_acute": 2026112442
+    },
+    "support_threshold": 0.03,
+    "auc_ceiling": 0.999999
+  },
+  "platform_status_counts": {
+    "GPL570": {
+      "supported": 2,
+      "uncertain": 1,
+      "not_supported": 0,
+      "not_evaluable": 0
+    },
+    "GPL96": {
+      "supported": 0,
+      "uncertain": 0,
+      "not_supported": 0,
+      "not_evaluable": 1
+    },
+    "RNA-seq": {
+      "supported": 0,
+      "uncertain": 2,
+      "not_supported": 0,
+      "not_evaluable": 0
+    }
+  },
+  "ad_metrics": {
+    "main": {
+      "analysis_set": "AD_all_complete_pairs",
+      "patients": 27,
+      "samples": 54,
+      "baseline_auc": 0.8902606310013718,
+      "baseline_auc_ci_low": 0.8092935528120714,
+      "baseline_auc_ci_high": 0.9698216735253772,
+      "combined_auc": 0.9204389574759945,
+      "combined_auc_ci_low": 0.8600823045267489,
+      "combined_auc_ci_high": 0.9766803840877915,
+      "delta_auc": 0.030178326474622708,
+      "delta_auc_ci_low": -0.012379972565157799,
+      "delta_auc_ci_high": 0.06999314128943741,
+      "status": "uncertain",
+      "status_detail": "Bootstrap 95% CI does not meet the prespecified support or rejection rule.",
+      "bootstrap_replicates": 2000,
+      "bootstrap_valid_delta": 2000,
+      "seed": 2026112441,
+      "paired_positive": 26,
+      "paired_negative": 1,
+      "paired_zero": 0,
+      "baseline_convergence_failures": 0,
+      "combined_convergence_failures": 0
+    },
+    "acute_sensitivity": {
+      "analysis_set": "AD_acute_sensitivity",
+      "patients": 21,
+      "samples": 42,
+      "baseline_auc": 0.9206349206349206,
+      "baseline_auc_ci_low": 0.8412698412698413,
+      "baseline_auc_ci_high": 0.9886621315192744,
+      "combined_auc": 0.9365079365079365,
+      "combined_auc_ci_low": 0.8616780045351474,
+      "combined_auc_ci_high": 0.9954648526077098,
+      "delta_auc": 0.015873015873015928,
+      "delta_auc_ci_low": -0.009070294784580546,
+      "delta_auc_ci_high": 0.04535147392290251,
+      "status": "uncertain",
+      "status_detail": "Bootstrap 95% CI does not meet the prespecified support or rejection rule.",
+      "bootstrap_replicates": 2000,
+      "bootstrap_valid_delta": 2000,
+      "seed": 2026112442,
+      "paired_positive": 20,
+      "paired_negative": 1,
+      "paired_zero": 0,
+      "baseline_convergence_failures": 0,
+      "combined_convergence_failures": 0
+    }
+  },
+  "ad_pairing": {
+    "pairs": 27,
+    "acute": 21,
+    "chronic": 6,
+    "all_complete": "true"
+  },
+  "convergence_failures": {
+    "ad_main": {
+      "baseline": 0,
+      "combined": 0
+    },
+    "ad_acute": {
+      "baseline": 0,
+      "combined": 0
+    }
+  },
+  "input_sha256": {
+    "amendment": "1A2319B073E0B744E060F7E3877A8493A0EF8343B6A888EB7CAD09833644A825",
+    "implementation": "AFC4804152483FE31AE2C3B127A23A8E0E57EAB4221BA98720550565909C04AE",
+    "program": "EB4AF778144E53F510A5474C2FF59C104BCD739A38B0A601F3377248B76CFFF2",
+    "a1_predictions": "87A3AC61A96F40CB9DAA5F6B7A589F61A12855856DE55DBDAD45BDC100AA1BCA",
+    "a1_metrics": "8F62F699D548C1B076316D726D893516DB70F9FF4E4B2E8CCB47A47932B61774",
+    "gse121212_predictions": "6F8721F6F05CA9A5E404A3A9F7ECBCB1ED479CA641FB17144320C034023CD0E8",
+    "gse121212_metrics": "90422DCE6C1B6CB012BDC289EF08E601BE8464B2C09F5D8F0393BF587C2F279F",
+    "gse201827_predictions": "A36DF33AE5193B1002A9F393A1797D2F872FFEC6771B1F8CCA6512C329B0A6A4",
+    "gse201827_metrics": "1C35AEE00462C1A839C9A2DDED76F14DD6CC24676DFE15108D2C912C6597FD81",
+    "ad_metadata": "E3E033F71E8746E5E28943AF07589D6BBFACFB4DF98A85E67242219C13BD0530",
+    "ad_expression": "DA9BE44A6BC4227D8E0EF3F10E97482734DB76438981D5F64E56A0BDBF4464A5",
+    "ad_coverage": "4F1CF1A0EE1718971DFCE90A1F3A5A8C250BAFBBC97D9AA5495AB11AFCE1CA8D"
+  },
+  "interpretation_boundary": [
+    "Direction is more consistent than effect size across platforms.",
+    "Only GPL570 contains supported cohorts.",
+    "AD is a disease-context audit within GSE121212, not an independent patient source.",
+    "Do not pool AD and psoriasis probabilities.",
+    "Results do not establish clinical utility, mechanism, causality or a unique biomarker."
+  ]
+}
