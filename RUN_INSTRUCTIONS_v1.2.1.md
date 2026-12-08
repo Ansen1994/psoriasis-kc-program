@@ -1,4 +1,4 @@
-# Run Instructions v1.2.0
+# Run Instructions v1.2.1
 
 ## Environment
 
@@ -11,9 +11,9 @@ Run commands from a project root that follows the manuscript repository layout. 
 
 ## Required inputs
 
-1. Download the GEO series, platform and annotation files listed in `INPUT_DATA_MANIFEST_v1.2.0.csv`.
+1. Download the GEO series, platform and annotation files listed in `INPUT_DATA_MANIFEST_v1.2.1.csv`.
 2. Download the MSigDB v2025.1 `c5.go` and `h.all` symbol GMT files listed in the manifest.
-3. Place the locked signature at `data/signature/KC_proliferating_signature.csv`; compare its SHA256 with `PARAMETER_FREEZE_v1.2.0.csv`.
+3. Place the locked signature at `data/signature/KC_proliferating_signature.csv`; compare its SHA256 with `PARAMETER_FREEZE_v1.2.1.csv`.
 4. Place the frozen derived inputs listed in the manifest at their expected lowercase paths.
 5. Confirm 30 unique genes: 15 up-regulated and 15 down-regulated.
 
@@ -55,8 +55,17 @@ Rscript analysis/67_gse173706_cellcycle_partial_correlation.R
 
 ## Historical workflows
 
-Earlier v3 metadata are preserved under `HISTORY/` for provenance only and are superseded by this v1.2.0 documentation. The `_exact_v13` script suffix identifies the historical exact-test revision implementation and should not be interpreted as the current archive version.
+Earlier v3 metadata are preserved under `HISTORY/` for provenance only and are superseded by this v1.2.1 documentation. The `_exact_v13` script suffix identifies the historical exact-test revision implementation and should not be interpreted as the current archive version.
 
 ## Reporting boundary
 
 The paired endpoint is lesional minus nonlesional within patient. The analysis does not test healthy-control diagnosis, severity prediction, treatment-response prediction or prospective clinical utility. The GSE121212 AD analysis is a same-data disease-context audit, not independent disease validation. Cohort-specific absolute differences are not pooled across scoring scales.
+
+
+## Core4/GO4 interval reconciliation supplement
+
+```text
+node analysis/68_reconcile_core4_go4_ci_20261208.mjs
+```
+
+This script uses frozen out-of-fold prediction files and performs no model fitting. On a case-sensitive filesystem, map the archive's uppercase `DATA/` directory to the lowercase `data/` path expected by the script. Expected results are in `DATA/integrated_validation/core4_go4_consistency_20261208/core4_go4_bootstrap_results.csv`; the GO4 reproduction gate must report `reproduced=true` for all four cohorts.

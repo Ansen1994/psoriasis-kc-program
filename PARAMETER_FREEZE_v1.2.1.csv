@@ -29,9 +29,9 @@ GSE154200_exact_p,6.46234853557052e-27,88 complete pairs
 primary_zero_differences,0,four primary paired cohorts
 primary_tied_absolute_ranks,0,four primary paired cohorts
 prespecification_evidence,no public preregistration record located,reporting boundary
-analysis_archive_label,v1.2.0,public software release tag v1.2.0
+analysis_archive_label,v1.2.1,public software release tag v1.2.1
 composition_adjustment,strict and broad cell-composition panels; ALR reference Fibroblast; MuSiC and NNLS,route-A composition sensitivity
 composition_auc_ceiling,0.999999,status classification
 A3_disease_context,"GSE121212 AD is a same-data contextual audit, not independent disease validation",A3 specificity audit
 cellcycle_partial_correlation,within-KC-cluster Spearman ranks residualized on donor factor,GSE173706 exploratory audit
-public_release_status,GitHub release tag v1.2.0 archived by Zenodo;version DOI cited from the Zenodo record for this release
+public_release_status,GitHub release tag v1.2.1 archived by Zenodo;version DOI shown on the corresponding Zenodo record

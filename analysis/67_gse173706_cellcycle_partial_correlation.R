@@ -1,4 +1,4 @@
-# 67_gse173706_cellcycle_partial_correlation.R (v1.2.0 archive)
+# 67_gse173706_cellcycle_partial_correlation.R (v1.2.1 archive)
 # Unsupervised KC-state reannotation in the independent GSE173706 cohort.
 options(stringsAsFactors = FALSE)
 suppressPackageStartupMessages({

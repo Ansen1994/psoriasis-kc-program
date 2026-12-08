@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the accompanying manuscript and the v1.2.0 software release."
+message: "If you use this code, please cite the accompanying manuscript and the v1.2.1 software release."
 title: "Analysis code for: A single-cell-informed proliferating-keratinocyte program provides a reproducible readout of psoriatic lesional state"
 authors:
   - family-names: Zhang
@@ -9,7 +9,7 @@ authors:
     given-names: Dongmei
     orcid: "https://orcid.org/0000-0002-0886-4191"
     affiliation: "Department of Dermatology, Jining No.1 People's Hospital, Jining, Shandong, PR China"
-version: 1.2.0
-date-released: 2026-12-05
+version: 1.2.1
+date-released: 2026-12-08
 license: MIT
 repository-code: "https://github.com/Ansen1994/psoriasis-kc-program"

@@ -32,3 +32,4 @@ A3 cohort/platform specificity,derived frozen output,data/route_a_a3_cohort_plat
 GSE173706 cell-cycle audit,derived frozen output,data/validation/gse173706_cellcycle_partial_correlation_20261201/,Archived with cluster-level partial correlations and cell scores.
 route-A composition amendment,analysis protocol amendment,docs/route-a-cell-composition-adjustment-amendment-2026-11-24.md,Protocol and implementation correction are archived.
 A3 cohort/platform amendment,analysis protocol amendment,docs/route-a-a3-cohort-platform-specificity-amendment-2026-11-24.md,"Amendment, implementation freeze, results, validation and deviations are archived."
+comparator signature registry,derived comparator definitions,data/benchmark/signature_registry.csv,Frozen nine-signature definitions archived for benchmark reproducibility

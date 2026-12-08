@@ -1,6 +1,6 @@
 # Historical v3 metadata (superseded)
 
-> Retained for provenance only; superseded by `README_ANALYSIS_CODE_v1.2.0.md`. Historical journal labels and titles may reflect an earlier manuscript version and are not current submission metadata.
+> Retained for provenance only; superseded by `README_ANALYSIS_CODE_v1.2.1.md`. Historical journal labels and titles may reflect an earlier manuscript version and are not current submission metadata.
 
 This file records the v3 analysis-package milestone. It adds the four-cohort patient-level effect audit and its figure pipeline to the frozen analysis package. The primary endpoint is the within-patient lesional-minus-nonlesional score difference across 182 complete patient pairs and 364 samples.
 

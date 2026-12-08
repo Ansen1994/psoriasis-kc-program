@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-08T05:51:38.188Z",
+  "status": "GO4_EXACT_REPRODUCTION_PASSED_CORE4_GO4_CONSISTENCY_COMPLETED",
+  "purpose": "Recompute Core4 and GO4 delta-AUC percentile intervals under the same frozen out-of-fold predictions, patient-level resampling, and A1 seeds; GO4 must reproduce the published A1 interval before Core4 is accepted.",
+  "method": {
+    "model_refitting": "None. Frozen out-of-fold predictions only.",
+    "go4_predictions": "data/a1_task_by_cohort_benchmark_2026-11-23/A1_patient_predictions_long.csv",
+    "core4_predictions": "data/integrated_validation/increment_stage_2026-11-19/increment_patient_predictions_long.csv",
+    "patient_resampling": true,
+    "replicates": 2000,
+    "percentile": "linear interpolation at 0.025 and 0.975",
+    "meaningful_delta_threshold": 0.03,
+    "cohorts": {
+      "GSE14905": {
+        "seed": 2026112311,
+        "patients": 28
+      },
+      "GSE41664": {
+        "seed": 2026112411,
+        "patients": 53
+      },
+      "GSE6710": {
+        "seed": 2026112511,
+        "patients": 13
+      },
+      "GSE154200": {
+        "seed": 2026112611,
+        "patients": 88
+      }
+    }
+  },
+  "inputs": {
+    "data/a1_task_by_cohort_benchmark_2026-11-23/A1_patient_predictions_long.csv": "87A3AC61A96F40CB9DAA5F6B7A589F61A12855856DE55DBDAD45BDC100AA1BCA",
+    "data/integrated_validation/increment_stage_2026-11-19/increment_patient_predictions_long.csv": "40BEAC00D515AA07C00B715E29543AE69092AD973C5F850A177A6CD570A1B9D5"
+  },
+  "assertions": [
+    {
+      "cohort": "GSE14905",
+      "expected_point": "0.317602",
+      "observed_point": "0.317602",
+      "expected_ci_low": "0.165816",
+      "observed_ci_low": "0.165816",
+      "expected_ci_high": "0.488552",
+      "observed_ci_high": "0.488552",
+      "reproduced": true
+    },
+    {
+      "cohort": "GSE41664",
+      "expected_point": "0.206479",
+      "observed_point": "0.206479",
+      "expected_ci_low": "0.134559",
+      "observed_ci_low": "0.134559",
+      "expected_ci_high": "0.283749",
+      "observed_ci_high": "0.283749",
+      "reproduced": true
+    },
+    {
+      "cohort": "GSE6710",
+      "expected_point": "0.000000",
+      "observed_point": "0.000000",
+      "expected_ci_low": "0.000000",
+      "observed_ci_low": "0.000000",
+      "expected_ci_high": "0.000000",
+      "observed_ci_high": "0.000000",
+      "reproduced": true
+    },
+    {
+      "cohort": "GSE154200",
+      "expected_point": "0.019370",
+      "observed_point": "0.019370",
+      "expected_ci_low": "0.007361",
+      "observed_ci_low": "0.007361",
+      "expected_ci_high": "0.033707",
+      "observed_ci_high": "0.033707",
+      "reproduced": true
+    }
+  ],
+  "results": [
+    {
+      "cohort": "GSE14905",
+      "family": "core4",
+      "seed": 2026112311,
+      "patients": 28,
+      "replicates": 2000,
+      "point_auc": "0.386480",
+      "ci_low": "0.204082",
+      "ci_high": "0.565147",
+      "status": "supported"
+    },
+    {
+      "cohort": "GSE14905",
+      "family": "go4",
+      "seed": 2026112311,
+      "patients": 28,
+      "replicates": 2000,
+      "point_auc": "0.317602",
+      "ci_low": "0.165816",
+      "ci_high": "0.488552",
+      "status": "supported"
+    },
+    {
+      "cohort": "GSE41664",
+      "family": "core4",
+      "seed": 2026112411,
+      "patients": 53,
+      "replicates": 2000,
+      "point_auc": "0.164115",
+      "ci_low": "0.072268",
+      "ci_high": "0.269500",
+      "status": "supported"
+    },
+    {
+      "cohort": "GSE41664",
+      "family": "go4",
+      "seed": 2026112411,
+      "patients": 53,
+      "replicates": 2000,
+      "point_auc": "0.206479",
+      "ci_low": "0.134559",
+      "ci_high": "0.283749",
+      "status": "supported"
+    },
+    {
+      "cohort": "GSE6710",
+      "family": "core4",
+      "seed": 2026112511,
+      "patients": 13,
+      "replicates": 2000,
+      "point_auc": "0.000000",
+      "ci_low": "0.000000",
+      "ci_high": "0.000000",
+      "status": "not_supported"
+    },
+    {
+      "cohort": "GSE6710",
+      "family": "go4",
+      "seed": 2026112511,
+      "patients": 13,
+      "replicates": 2000,
+      "point_auc": "0.000000",
+      "ci_low": "0.000000",
+      "ci_high": "0.000000",
+      "status": "not_supported"
+    },
+    {
+      "cohort": "GSE154200",
+      "family": "core4",
+      "seed": 2026112611,
+      "patients": 88,
+      "replicates": 2000,
+      "point_auc": "0.002970",
+      "ci_low": "-0.000129",
+      "ci_high": "0.007231",
+      "status": "not_supported"
+    },
+    {
+      "cohort": "GSE154200",
+      "family": "go4",
+      "seed": 2026112611,
+      "patients": 88,
+      "replicates": 2000,
+      "point_auc": "0.019370",
+      "ci_low": "0.007361",
+      "ci_high": "0.033707",
+      "status": "uncertain"
+    }
+  ],
+  "outputs": {
+    "results": "data/integrated_validation/core4_go4_consistency_20261208/core4_go4_bootstrap_results.csv",
+    "assertions": "data/integrated_validation/core4_go4_consistency_20261208/go4_reproduction_assertions.csv",
+    "predictions": "data/integrated_validation/core4_go4_consistency_20261208/core4_go4_patient_predictions.csv"
+  }
+}
